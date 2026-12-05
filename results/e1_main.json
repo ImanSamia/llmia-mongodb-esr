@@ -1,0 +1,1766 @@
+{
+  "run_at": "2026-12-05T14:55:48",
+  "mongodb_version": "8.0.38",
+  "documents": 50000,
+  "runs_per_query": 20,
+  "configs": [
+    {
+      "config": "B0_no_index",
+      "indexes": [],
+      "summary": {
+        "num_indexes": 0,
+        "index_mb": 0.0,
+        "total_docs_examined": 500000,
+        "sum_mean_ms": 555.72,
+        "sum_p95_ms": 883.91,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 3706,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 48.343,
+          "std_ms": 11.019,
+          "p95_ms": 78.513
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 12542,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 95.275,
+          "std_ms": 12.003,
+          "p95_ms": 134.07
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 2584,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 32.382,
+          "std_ms": 5.455,
+          "p95_ms": 46.462
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 11434,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 99.945,
+          "std_ms": 28.493,
+          "p95_ms": 174.267
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 15861,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 147.631,
+          "std_ms": 12.526,
+          "p95_ms": 175.408
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 1390,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 29.15,
+          "std_ms": 7.976,
+          "p95_ms": 55.664
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 703,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 29.016,
+          "std_ms": 13.178,
+          "p95_ms": 78.1
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 47,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 29.46,
+          "std_ms": 13.002,
+          "p95_ms": 77.819
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 1053,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 24.369,
+          "std_ms": 3.339,
+          "p95_ms": 36.711
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 10,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 20.144,
+          "std_ms": 1.962,
+          "p95_ms": 26.897
+        }
+      ]
+    },
+    {
+      "config": "B1_single_field",
+      "indexes": [
+        [
+          [
+            "customer.city",
+            1
+          ]
+        ],
+        [
+          [
+            "status",
+            1
+          ]
+        ],
+        [
+          [
+            "orderDate",
+            1
+          ]
+        ],
+        [
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ]
+        ],
+        [
+          [
+            "tags",
+            1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 8,
+        "index_mb": 3.6,
+        "total_docs_examined": 264168,
+        "sum_mean_ms": 701.11,
+        "sum_p95_ms": 1032.55,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 90.199,
+          "std_ms": 8.445,
+          "p95_ms": 117.933
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 140.754,
+          "std_ms": 26.517,
+          "p95_ms": 234.931
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.tier_1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 7526,
+          "totalKeysExamined": 7526,
+          "mean_ms": 19.714,
+          "std_ms": 3.176,
+          "p95_ms": 27.771
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 144.316,
+          "std_ms": 26.857,
+          "p95_ms": 240.892
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 201.439,
+          "std_ms": 22.963,
+          "p95_ms": 274.633
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "SORT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1"
+          ],
+          "nReturned": 1390,
+          "totalDocsExamined": 1390,
+          "totalKeysExamined": 1390,
+          "mean_ms": 8.518,
+          "std_ms": 1.641,
+          "p95_ms": 13.459
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "SORT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 4534,
+          "totalKeysExamined": 4534,
+          "mean_ms": 9.15,
+          "std_ms": 1.804,
+          "p95_ms": 14.64
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 586,
+          "totalKeysExamined": 586,
+          "mean_ms": 2.11,
+          "std_ms": 0.961,
+          "p95_ms": 4.825
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 84.216,
+          "std_ms": 7.916,
+          "p95_ms": 102.475
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "LIMIT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 132,
+          "totalKeysExamined": 132,
+          "mean_ms": 0.694,
+          "std_ms": 0.135,
+          "p95_ms": 0.992
+        }
+      ]
+    },
+    {
+      "config": "B2_rule_esr",
+      "indexes": [
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ]
+        ],
+        [
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "total",
+            -1
+          ],
+          [
+            "orderDate",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ]
+        ],
+        [
+          [
+            "tags",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "payment",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "orderDate",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 10,
+        "index_mb": 11.44,
+        "total_docs_examined": 97940,
+        "sum_mean_ms": 418.3,
+        "sum_p95_ms": 612.99,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_status_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 3706,
+          "totalKeysExamined": 3811,
+          "mean_ms": 26.59,
+          "std_ms": 10.729,
+          "p95_ms": 59.273
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 12542,
+          "totalKeysExamined": 12542,
+          "mean_ms": 78.637,
+          "std_ms": 8.864,
+          "p95_ms": 101.245
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.tier_1_orderDate_1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 2584,
+          "totalKeysExamined": 2584,
+          "mean_ms": 14.022,
+          "std_ms": 2.116,
+          "p95_ms": 18.89
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 11434,
+          "totalKeysExamined": 12408,
+          "mean_ms": 75.82,
+          "std_ms": 10.147,
+          "p95_ms": 96.561
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "items.category_1_total_-1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 15861,
+          "totalKeysExamined": 15861,
+          "mean_ms": 119.8,
+          "std_ms": 23.149,
+          "p95_ms": 197.674
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_-1_orderDate_1"
+          ],
+          "nReturned": 1390,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 50000,
+          "mean_ms": 88.526,
+          "std_ms": 10.164,
+          "p95_ms": 114.878
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_customer.tier_1_orderDate_-1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 703,
+          "totalKeysExamined": 703,
+          "mean_ms": 4.062,
+          "std_ms": 1.099,
+          "p95_ms": 7.764
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "tags_1_status_1_total_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 47,
+          "totalKeysExamined": 47,
+          "mean_ms": 0.639,
+          "std_ms": 0.104,
+          "p95_ms": 0.866
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_payment_1_total_-1_orderDate_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 1053,
+          "totalKeysExamined": 3126,
+          "mean_ms": 9.632,
+          "std_ms": 1.554,
+          "p95_ms": 14.14
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "LIMIT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_total_-1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 10,
+          "totalKeysExamined": 10,
+          "mean_ms": 0.57,
+          "std_ms": 0.29,
+          "p95_ms": 1.7
+        }
+      ]
+    },
+    {
+      "config": "L1_llm",
+      "indexes": [
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ]
+        ],
+        [
+          [
+            "total",
+            1
+          ],
+          [
+            "tags",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 6,
+        "index_mb": 11.55,
+        "total_docs_examined": 49330,
+        "sum_mean_ms": 388.22,
+        "sum_p95_ms": 591.63,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 3706,
+          "totalKeysExamined": 12542,
+          "mean_ms": 42.008,
+          "std_ms": 16.933,
+          "p95_ms": 108.194
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 12542,
+          "totalKeysExamined": 12542,
+          "mean_ms": 80.615,
+          "std_ms": 10.662,
+          "p95_ms": 109.869
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1_total_-1_customer.tier_1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 2584,
+          "totalKeysExamined": 16724,
+          "mean_ms": 34.767,
+          "std_ms": 6.359,
+          "p95_ms": 54.66
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 11434,
+          "totalKeysExamined": 12408,
+          "mean_ms": 74.364,
+          "std_ms": 7.796,
+          "p95_ms": 87.709
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "items.category_1_total_-1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 15861,
+          "totalKeysExamined": 15861,
+          "mean_ms": 116.283,
+          "std_ms": 18.498,
+          "p95_ms": 168.624
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1_total_-1_customer.tier_1"
+          ],
+          "nReturned": 1390,
+          "totalDocsExamined": 1390,
+          "totalKeysExamined": 1390,
+          "mean_ms": 10.631,
+          "std_ms": 1.441,
+          "p95_ms": 14.761
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_total_-1_customer.tier_1_orderDate_-1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 703,
+          "totalKeysExamined": 4526,
+          "mean_ms": 11.92,
+          "std_ms": 1.521,
+          "p95_ms": 17.062
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1_tags_1_status_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 47,
+          "totalKeysExamined": 687,
+          "mean_ms": 1.424,
+          "std_ms": 0.196,
+          "p95_ms": 1.819
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 1053,
+          "totalKeysExamined": 4151,
+          "mean_ms": 15.712,
+          "std_ms": 3.914,
+          "p95_ms": 28.207
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "LIMIT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_total_-1_customer.tier_1_orderDate_-1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 10,
+          "totalKeysExamined": 10,
+          "mean_ms": 0.5,
+          "std_ms": 0.096,
+          "p95_ms": 0.73
+        }
+      ]
+    },
+    {
+      "config": "L2_llm_esr_hint",
+      "indexes": [
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        [
+          [
+            "tags",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 6,
+        "index_mb": 10.03,
+        "total_docs_examined": 49330,
+        "sum_mean_ms": 379.62,
+        "sum_p95_ms": 551.4,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 3706,
+          "totalKeysExamined": 12542,
+          "mean_ms": 42.708,
+          "std_ms": 12.815,
+          "p95_ms": 76.916
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 12542,
+          "totalKeysExamined": 12542,
+          "mean_ms": 76.965,
+          "std_ms": 9.826,
+          "p95_ms": 97.981
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1_customer.tier_1_total_-1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 2584,
+          "totalKeysExamined": 16721,
+          "mean_ms": 32.261,
+          "std_ms": 3.491,
+          "p95_ms": 44.382
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 11434,
+          "totalKeysExamined": 12408,
+          "mean_ms": 72.932,
+          "std_ms": 8.72,
+          "p95_ms": 95.383
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "items.category_1_total_-1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 15861,
+          "totalKeysExamined": 15861,
+          "mean_ms": 116.713,
+          "std_ms": 23.653,
+          "p95_ms": 185.73
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1_customer.tier_1_total_-1"
+          ],
+          "nReturned": 1390,
+          "totalDocsExamined": 1390,
+          "totalKeysExamined": 1390,
+          "mean_ms": 11.774,
+          "std_ms": 2.219,
+          "p95_ms": 15.921
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "SORT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_total_-1_customer.tier_1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 703,
+          "totalKeysExamined": 4526,
+          "mean_ms": 10.765,
+          "std_ms": 1.27,
+          "p95_ms": 14.41
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "tags_1_status_1_total_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 47,
+          "totalKeysExamined": 47,
+          "mean_ms": 0.659,
+          "std_ms": 0.21,
+          "p95_ms": 1.422
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 1053,
+          "totalKeysExamined": 4151,
+          "mean_ms": 14.308,
+          "std_ms": 1.384,
+          "p95_ms": 18.106
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "LIMIT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_total_-1_customer.tier_1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 10,
+          "totalKeysExamined": 10,
+          "mean_ms": 0.536,
+          "std_ms": 0.184,
+          "p95_ms": 1.15
+        }
+      ]
+    },
+    {
+      "config": "L3_llm_naive_checker",
+      "indexes": [
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "orderDate",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "tags",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 6,
+        "index_mb": 8.52,
+        "total_docs_examined": 97940,
+        "sum_mean_ms": 424.29,
+        "sum_p95_ms": 690.22,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_customer.city_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 3706,
+          "totalKeysExamined": 3811,
+          "mean_ms": 23.722,
+          "std_ms": 6.546,
+          "p95_ms": 42.951
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_customer.city_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 12542,
+          "totalKeysExamined": 12542,
+          "mean_ms": 110.184,
+          "std_ms": 23.691,
+          "p95_ms": 193.092
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.tier_1_orderDate_1_total_1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 2584,
+          "totalKeysExamined": 2584,
+          "mean_ms": 14.619,
+          "std_ms": 2.121,
+          "p95_ms": 19.949
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_status_1_total_-1_orderDate_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 11434,
+          "totalKeysExamined": 11440,
+          "mean_ms": 109.265,
+          "std_ms": 17.004,
+          "p95_ms": 155.332
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "items.category_1_total_-1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 15861,
+          "totalKeysExamined": 15861,
+          "mean_ms": 117.957,
+          "std_ms": 25.018,
+          "p95_ms": 206.011
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "SORT",
+            "COLLSCAN"
+          ],
+          "indexes_used": [],
+          "nReturned": 1390,
+          "totalDocsExamined": 50000,
+          "totalKeysExamined": 0,
+          "mean_ms": 26.996,
+          "std_ms": 3.901,
+          "p95_ms": 41.046
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_customer.tier_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 703,
+          "totalKeysExamined": 703,
+          "mean_ms": 4.352,
+          "std_ms": 1.26,
+          "p95_ms": 8.748
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "tags_1_status_1_total_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 47,
+          "totalKeysExamined": 47,
+          "mean_ms": 0.621,
+          "std_ms": 0.07,
+          "p95_ms": 0.772
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_status_1_total_-1_orderDate_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 1053,
+          "totalKeysExamined": 3126,
+          "mean_ms": 11.289,
+          "std_ms": 2.149,
+          "p95_ms": 14.689
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.city_1_customer.tier_1_orderDate_-1_total_1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 10,
+          "totalKeysExamined": 4534,
+          "mean_ms": 5.283,
+          "std_ms": 0.833,
+          "p95_ms": 7.627
+        }
+      ]
+    },
+    {
+      "config": "L4_llm_validated",
+      "indexes": [
+        [
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "payment",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ],
+        [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        [
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        [
+          [
+            "customer.tier",
+            1
+          ],
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        [
+          [
+            "total",
+            1
+          ],
+          [
+            "tags",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ]
+      ],
+      "summary": {
+        "num_indexes": 6,
+        "index_mb": 11.62,
+        "total_docs_examined": 49452,
+        "sum_mean_ms": 375.54,
+        "sum_p95_ms": 554.51,
+        "integrity_ok": true
+      },
+      "queries": [
+        {
+          "id": "Q1",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 3706,
+          "totalDocsExamined": 3706,
+          "totalKeysExamined": 12542,
+          "mean_ms": 37.281,
+          "std_ms": 3.156,
+          "p95_ms": 45.769
+        },
+        {
+          "id": "Q2",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "status_1_orderDate_-1_customer.city_1_total_1"
+          ],
+          "nReturned": 12542,
+          "totalDocsExamined": 12542,
+          "totalKeysExamined": 12542,
+          "mean_ms": 80.769,
+          "std_ms": 17.245,
+          "p95_ms": 132.826
+        },
+        {
+          "id": "Q3",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.tier_1_orderDate_1_customer.city_1_total_1"
+          ],
+          "nReturned": 2584,
+          "totalDocsExamined": 2584,
+          "totalKeysExamined": 2584,
+          "mean_ms": 15.564,
+          "std_ms": 2.887,
+          "p95_ms": 21.319
+        },
+        {
+          "id": "Q4",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 11434,
+          "totalDocsExamined": 11434,
+          "totalKeysExamined": 12408,
+          "mean_ms": 73.807,
+          "std_ms": 9.201,
+          "p95_ms": 96.019
+        },
+        {
+          "id": "Q5",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "items.category_1_total_-1"
+          ],
+          "nReturned": 15861,
+          "totalDocsExamined": 15861,
+          "totalKeysExamined": 15861,
+          "mean_ms": 121.486,
+          "std_ms": 22.946,
+          "p95_ms": 185.137
+        },
+        {
+          "id": "Q6",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "orderDate_1_total_-1_customer.tier_1"
+          ],
+          "nReturned": 1390,
+          "totalDocsExamined": 1390,
+          "totalKeysExamined": 1390,
+          "mean_ms": 12.439,
+          "std_ms": 4.237,
+          "p95_ms": 27.01
+        },
+        {
+          "id": "Q7",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "customer.tier_1_orderDate_1_customer.city_1_total_1"
+          ],
+          "nReturned": 703,
+          "totalDocsExamined": 703,
+          "totalKeysExamined": 7527,
+          "mean_ms": 17.294,
+          "std_ms": 2.641,
+          "p95_ms": 24.359
+        },
+        {
+          "id": "Q8",
+          "plan_stages": [
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1_tags_1_status_1"
+          ],
+          "nReturned": 47,
+          "totalDocsExamined": 47,
+          "totalKeysExamined": 687,
+          "mean_ms": 1.354,
+          "std_ms": 0.133,
+          "p95_ms": 1.765
+        },
+        {
+          "id": "Q9",
+          "plan_stages": [
+            "FETCH",
+            "SORT",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "payment_1_orderDate_-1_total_1_status_1"
+          ],
+          "nReturned": 1053,
+          "totalDocsExamined": 1053,
+          "totalKeysExamined": 4151,
+          "mean_ms": 14.823,
+          "std_ms": 2.007,
+          "p95_ms": 19.291
+        },
+        {
+          "id": "Q10",
+          "plan_stages": [
+            "LIMIT",
+            "FETCH",
+            "IXSCAN"
+          ],
+          "indexes_used": [
+            "total_1_tags_1_status_1"
+          ],
+          "nReturned": 10,
+          "totalDocsExamined": 132,
+          "totalKeysExamined": 173,
+          "mean_ms": 0.719,
+          "std_ms": 0.111,
+          "p95_ms": 1.017
+        }
+      ]
+    }
+  ]
+}
