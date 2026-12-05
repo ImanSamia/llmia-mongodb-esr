@@ -1,0 +1,322 @@
+[
+  {
+    "threshold": 0.0,
+    "start_cost": 199032,
+    "final_cost": 120769,
+    "change_pct": -39.3,
+    "start_per_query": {
+      "Q1": 7517,
+      "Q2": 25084,
+      "Q3": 5168,
+      "Q4": 23842,
+      "Q5": 31722,
+      "Q6": 100000,
+      "Q7": 1406,
+      "Q8": 94,
+      "Q9": 4179,
+      "Q10": 20
+    },
+    "final_per_query": {
+      "Q1": 25084,
+      "Q2": 25084,
+      "Q3": 5168,
+      "Q4": 23842,
+      "Q5": 31722,
+      "Q6": 4170,
+      "Q7": 1406,
+      "Q8": 94,
+      "Q9": 4179,
+      "Q10": 20
+    },
+    "final_indexes": [
+      [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ]
+    ]
+  },
+  {
+    "threshold": 0.05,
+    "start_cost": 199032,
+    "final_cost": 120769,
+    "change_pct": -39.3,
+    "start_per_query": {
+      "Q1": 7517,
+      "Q2": 25084,
+      "Q3": 5168,
+      "Q4": 23842,
+      "Q5": 31722,
+      "Q6": 100000,
+      "Q7": 1406,
+      "Q8": 94,
+      "Q9": 4179,
+      "Q10": 20
+    },
+    "final_per_query": {
+      "Q1": 25084,
+      "Q2": 25084,
+      "Q3": 5168,
+      "Q4": 23842,
+      "Q5": 31722,
+      "Q6": 4170,
+      "Q7": 1406,
+      "Q8": 94,
+      "Q9": 4179,
+      "Q10": 20
+    },
+    "final_indexes": [
+      [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ]
+    ]
+  }
+]
