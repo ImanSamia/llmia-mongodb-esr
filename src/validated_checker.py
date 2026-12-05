@@ -66,7 +66,9 @@ def validate(coll, indexes, workload, sel_by_query, threshold=THRESHOLD):
 
 
 if __name__ == "__main__":
-    # Re-uses the saved LLM answer: no new API call needed
+    # Usage:  python src/validated_checker.py llm_no_esr_hint
+    #         python src/validated_checker.py llm_esr_hint
+    import sys
     from pymongo import MongoClient
     from stats import field_selectivity
     from workload import WORKLOAD
@@ -75,17 +77,17 @@ if __name__ == "__main__":
     total = orders.estimated_document_count()
     sel = {q["id"]: field_selectivity(orders, q, total) for q in WORKLOAD}
 
-    with open("results/llm_no_esr_hint.json") as f:
+    name = sys.argv[1] if len(sys.argv) > 1 else "llm_no_esr_hint"
+    with open(f"results/{name}.json") as f:
         llm = json.load(f)
 
     res = validate(orders, llm["indexes"], WORKLOAD, sel)
     for e in res["log"]:
-        mark = "KEEP" if e["accepted"] else "skip"
-        print(f"{mark} index {e['index']} (for {e['for_query']}): "
-              f"work {e['cost_before']} -> {e['cost_after']}")
-    print(f"\nWorkload work: {res['start_cost']} -> {res['final_cost']}")
-    print("Final indexes:")
-    for keys in res["final_indexes"]:
-        print("  ", keys)
-    with open("results/validated_no_esr_hint.json", "w") as f:
+        if e["accepted"]:
+            print(f"KEEP index {e['index']} (for {e['for_query']}): "
+                  f"{e['before']} -> {e['after']}  work {e['cost_before']} -> {e['cost_after']}")
+    rejected = sum(1 for e in res["log"] if not e["accepted"])
+    print(f"Rejected {rejected} of {len(res['log'])} changes")
+    print(f"Workload work: {res['start_cost']} -> {res['final_cost']}")
+    with open(f"results/validated_{name}.json", "w") as f:
         json.dump(res, f, indent=2)

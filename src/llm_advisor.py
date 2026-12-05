@@ -71,25 +71,27 @@ def recommend(workload, sel_by_query, max_indexes=6, esr_hint=False):
 
 
 if __name__ == "__main__":
-    # Ask the LLM WITHOUT the ESR hint, then see what the checker would fix
+    # Usage:  python src/llm_advisor.py              (no ESR hint)
+    #         python src/llm_advisor.py --esr-hint   (with ESR hint)
+    import sys
     from pymongo import MongoClient
     from checker import check_indexes
     from stats import field_selectivity
     from workload import WORKLOAD
 
+    hint = "--esr-hint" in sys.argv
+    name = "llm_esr_hint" if hint else "llm_no_esr_hint"
+
     orders = MongoClient().shop.orders
     total = orders.estimated_document_count()
     sel = {q["id"]: field_selectivity(orders, q, total) for q in WORKLOAD}
 
-    out = recommend(WORKLOAD, sel, max_indexes=6, esr_hint=False)
+    out = recommend(WORKLOAD, sel, max_indexes=6, esr_hint=hint)
     os.makedirs("results", exist_ok=True)
-    with open("results/llm_no_esr_hint.json", "w") as f:
+    with open(f"results/{name}.json", "w") as f:
         json.dump(out, f, indent=2, default=str)
 
-    print("LLM suggested:")
+    print(f"LLM suggested ({'with' if hint else 'without'} ESR hint):")
     for keys in out["indexes"]:
         print("  ", keys)
-    fixed, changes = check_indexes(out["indexes"], WORKLOAD, sel)
-    print(f"\nChecker changed {len(changes)} of {len(out['indexes'])} indexes:")
-    for c in changes:
-        print(f"  {c['query']}: {c['before']}  ->  {c['after']}")
+    print(f"\nSaved to results/{name}.json")
