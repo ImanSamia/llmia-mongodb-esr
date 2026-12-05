@@ -1,0 +1,1748 @@
+{
+  "start_indexes": [
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "payment",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ],
+    [
+      [
+        "items.category",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ],
+    [
+      [
+        "orderDate",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "customer.tier",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ]
+    ],
+    [
+      [
+        "total",
+        1
+      ],
+      [
+        "tags",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ]
+  ],
+  "final_indexes": [
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "payment",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ],
+    [
+      [
+        "items.category",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ],
+    [
+      [
+        "orderDate",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "customer.tier",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        1
+      ],
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "total",
+        1
+      ],
+      [
+        "tags",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ]
+  ],
+  "start_cost": 133317,
+  "final_cost": 121760,
+  "start_per_query": {
+    "Q1": 16248,
+    "Q2": 25084,
+    "Q3": 19308,
+    "Q4": 23842,
+    "Q5": 31722,
+    "Q6": 4170,
+    "Q7": 5932,
+    "Q8": 734,
+    "Q9": 6257,
+    "Q10": 20
+  },
+  "final_per_query": {
+    "Q1": 16248,
+    "Q2": 25084,
+    "Q3": 5168,
+    "Q4": 23842,
+    "Q5": 31722,
+    "Q6": 4170,
+    "Q7": 8230,
+    "Q8": 734,
+    "Q9": 6257,
+    "Q10": 305
+  },
+  "log": [
+    {
+      "index": 0,
+      "for_query": "Q1",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 199502,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q3",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 291985,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q4",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 291985,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q5",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 292082,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q6",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 291985,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q7",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 213716,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q8",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 302199,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q9",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 302198,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "for_query": "Q10",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 291985,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q1",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 209549,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q2",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 209549,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q3",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 215893,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q5",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 215999,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q6",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 215893,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q7",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 215893,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q8",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 216453,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "for_query": "Q9",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 207397,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "for_query": "Q1",
+      "before": [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "items.category",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 218774,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "for_query": "Q6",
+      "before": [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "items.category",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 218774,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "for_query": "Q1",
+      "before": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 133316,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "for_query": "Q3",
+      "before": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 240850,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "for_query": "Q5",
+      "before": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 260277,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "for_query": "Q7",
+      "before": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 240850,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "for_query": "Q8",
+      "before": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 260277,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q1",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 132908,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q2",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 227670,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q3",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 133317,
+      "cost_after": 121760,
+      "accepted": true
+    },
+    {
+      "index": 4,
+      "for_query": "Q4",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 227670,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q5",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 228067,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q6",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 227670,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q7",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 129076,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q8",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 228067,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q9",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 228067,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "for_query": "Q10",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 133317,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "for_query": "Q1",
+      "before": [
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 244012,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "for_query": "Q5",
+      "before": [
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 121759,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "for_query": "Q8",
+      "before": [
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 220815,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "for_query": "Q9",
+      "before": [
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "tags",
+          1
+        ]
+      ],
+      "cost_before": 121760,
+      "cost_after": 244012,
+      "accepted": false
+    }
+  ]
+}
