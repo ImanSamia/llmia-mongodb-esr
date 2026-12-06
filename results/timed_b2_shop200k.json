@@ -1,0 +1,2229 @@
+{
+  "start_indexes": [
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ]
+    ],
+    [
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        1
+      ]
+    ],
+    [
+      [
+        "payment",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "items.category",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ],
+    [
+      [
+        "total",
+        -1
+      ],
+      [
+        "orderDate",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ]
+    ],
+    [
+      [
+        "tags",
+        1
+      ],
+      [
+        "status",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "payment",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "orderDate",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ]
+  ],
+  "final_indexes": [
+    [
+      [
+        "orderDate",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ],
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ]
+    ],
+    [
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        1
+      ]
+    ],
+    [
+      [
+        "payment",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "items.category",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ],
+    [
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "customer.tier",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ]
+    ],
+    [
+      [
+        "tags",
+        1
+      ],
+      [
+        "status",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "payment",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "orderDate",
+        1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ]
+  ],
+  "start_ms": 843,
+  "final_ms": 430,
+  "start_per_query": {
+    "Q1": 31,
+    "Q2": 93,
+    "Q3": 17,
+    "Q4": 109,
+    "Q5": 130,
+    "Q6": 431,
+    "Q7": 5,
+    "Q8": 1,
+    "Q9": 26,
+    "Q10": 0
+  },
+  "final_per_query": {
+    "Q1": 94,
+    "Q2": 78,
+    "Q3": 17,
+    "Q4": 86,
+    "Q5": 103,
+    "Q6": 24,
+    "Q7": 5,
+    "Q8": 1,
+    "Q9": 22,
+    "Q10": 0
+  },
+  "log": [
+    {
+      "index": 0,
+      "change": "reorder for Q2",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 843,
+      "ms_after": 832,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 843,
+      "ms_after": 842,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q4",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 843,
+      "ms_after": 827,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q5",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 843,
+      "ms_after": 885,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 843,
+      "ms_after": 806,
+      "accepted": true
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q7",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 874,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q8",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 816,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q9",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 856,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "reorder for Q10",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1015,
+      "accepted": false
+    },
+    {
+      "index": 0,
+      "change": "drop",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 806,
+      "ms_after": 980,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1758,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "change": "reorder for Q4",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1542,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "change": "reorder for Q8",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 839,
+      "accepted": false
+    },
+    {
+      "index": 1,
+      "change": "drop",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": null,
+      "ms_before": 806,
+      "ms_after": 1714,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 970,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 933,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "change": "reorder for Q7",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 912,
+      "accepted": false
+    },
+    {
+      "index": 2,
+      "change": "drop",
+      "before": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 806,
+      "ms_after": 933,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1162,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q2",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1152,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1246,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q5",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1237,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1117,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q8",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1483,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "reorder for Q9",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1274,
+      "accepted": false
+    },
+    {
+      "index": 3,
+      "change": "drop",
+      "before": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 806,
+      "ms_after": 1329,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "items.category",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1166,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "items.category",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 1475,
+      "accepted": false
+    },
+    {
+      "index": 4,
+      "change": "drop",
+      "before": [
+        [
+          "items.category",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": null,
+      "ms_before": 806,
+      "ms_after": 1540,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 806,
+      "ms_after": 459,
+      "accepted": true
+    },
+    {
+      "index": 5,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 484,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 447,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "change": "reorder for Q8",
+      "before": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 884,
+      "accepted": false
+    },
+    {
+      "index": 5,
+      "change": "drop",
+      "before": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 459,
+      "ms_after": 482,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 482,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q2",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 519,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 513,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 498,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q10",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 462,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "drop",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": null,
+      "ms_before": 459,
+      "ms_after": 546,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 495,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "reorder for Q2",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 498,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "reorder for Q4",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 1013,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "reorder for Q5",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 1112,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "reorder for Q9",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "tags",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 475,
+      "accepted": false
+    },
+    {
+      "index": 7,
+      "change": "drop",
+      "before": [
+        [
+          "tags",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 459,
+      "ms_after": 471,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 721,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q2",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 732,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q3",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 642,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q4",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "status",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 705,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q5",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 1516,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 834,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q7",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          -1
+        ],
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 970,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "reorder for Q8",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": [
+        [
+          "status",
+          1
+        ],
+        [
+          "total",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 503,
+      "accepted": false
+    },
+    {
+      "index": 8,
+      "change": "drop",
+      "before": [
+        [
+          "status",
+          1
+        ],
+        [
+          "payment",
+          1
+        ],
+        [
+          "total",
+          -1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "after": null,
+      "ms_before": 459,
+      "ms_after": 577,
+      "accepted": false
+    },
+    {
+      "index": 9,
+      "change": "reorder for Q1",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 451,
+      "accepted": false
+    },
+    {
+      "index": 9,
+      "change": "reorder for Q4",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 835,
+      "accepted": false
+    },
+    {
+      "index": 9,
+      "change": "reorder for Q5",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "total",
+          -1
+        ],
+        [
+          "customer.city",
+          1
+        ]
+      ],
+      "ms_before": 459,
+      "ms_after": 1173,
+      "accepted": false
+    },
+    {
+      "index": 9,
+      "change": "drop",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "total",
+          -1
+        ]
+      ],
+      "after": null,
+      "ms_before": 459,
+      "ms_after": 502,
+      "accepted": false
+    }
+  ]
+}
