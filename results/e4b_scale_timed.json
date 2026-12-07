@@ -1,0 +1,1828 @@
+[
+  {
+    "database": "shop200k",
+    "documents": 200000,
+    "config": "B0_no_index",
+    "num_indexes": 0,
+    "index_mb": 0.0,
+    "total_docs_examined": 2000000,
+    "sum_median_ms": 1046,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 14598,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 102,
+        "runs_ms": [
+          106,
+          96,
+          96,
+          104,
+          102
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 50179,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 116,
+        "runs_ms": [
+          109,
+          116,
+          102,
+          120,
+          146
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 10170,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "COLLSCAN"
+        ],
+        "median_ms": 80,
+        "runs_ms": [
+          79,
+          81,
+          77,
+          88,
+          80
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 46458,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 107,
+        "runs_ms": [
+          106,
+          131,
+          106,
+          107,
+          119
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 63490,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 202,
+        "runs_ms": [
+          185,
+          202,
+          219,
+          238,
+          188
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 5656,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 82,
+        "runs_ms": [
+          87,
+          79,
+          81,
+          82,
+          83
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 2747,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 83,
+        "runs_ms": [
+          119,
+          86,
+          83,
+          78,
+          76
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 186,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "COLLSCAN"
+        ],
+        "median_ms": 94,
+        "runs_ms": [
+          117,
+          122,
+          91,
+          94,
+          93
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 4235,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 91,
+        "runs_ms": [
+          101,
+          89,
+          91,
+          89,
+          111
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 89,
+        "runs_ms": [
+          82,
+          89,
+          93,
+          92,
+          81
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop200k",
+    "documents": 200000,
+    "config": "B2_rule_esr",
+    "num_indexes": 10,
+    "index_mb": 44.09,
+    "total_docs_examined": 392073,
+    "sum_median_ms": 729,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 14598,
+        "totalDocsExamined": 14598,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 28,
+        "runs_ms": [
+          30,
+          27,
+          28,
+          31,
+          26
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 50179,
+        "totalDocsExamined": 50179,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 82,
+        "runs_ms": [
+          82,
+          80,
+          85,
+          84,
+          77
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 10170,
+        "totalDocsExamined": 10170,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 16,
+        "runs_ms": [
+          20,
+          15,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 46458,
+        "totalDocsExamined": 46458,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 89,
+        "runs_ms": [
+          90,
+          89,
+          94,
+          82,
+          85
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 63490,
+        "totalDocsExamined": 63490,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 104,
+        "runs_ms": [
+          104,
+          104,
+          102,
+          110,
+          100
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 5656,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 381,
+        "runs_ms": [
+          480,
+          375,
+          377,
+          381,
+          384
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 2747,
+        "totalDocsExamined": 2747,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 5,
+        "runs_ms": [
+          7,
+          5,
+          5,
+          6,
+          5
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 186,
+        "totalDocsExamined": 186,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1,
+        "runs_ms": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 4235,
+        "totalDocsExamined": 4235,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 23,
+        "runs_ms": [
+          22,
+          21,
+          24,
+          23,
+          29
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop200k",
+    "documents": 200000,
+    "config": "B2_timed",
+    "num_indexes": 10,
+    "index_mb": 48.32,
+    "total_docs_examined": 233310,
+    "sum_median_ms": 467,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 14598,
+        "totalDocsExamined": 50179,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 100,
+        "runs_ms": [
+          98,
+          104,
+          100,
+          92,
+          117
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 50179,
+        "totalDocsExamined": 50179,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 98,
+        "runs_ms": [
+          79,
+          124,
+          96,
+          98,
+          103
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 10170,
+        "totalDocsExamined": 10170,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 17,
+        "runs_ms": [
+          16,
+          18,
+          20,
+          17,
+          16
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 46458,
+        "totalDocsExamined": 46458,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 87,
+        "runs_ms": [
+          91,
+          92,
+          87,
+          86,
+          85
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 63490,
+        "totalDocsExamined": 63490,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 105,
+        "runs_ms": [
+          107,
+          102,
+          104,
+          105,
+          107
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 5656,
+        "totalDocsExamined": 5656,
+        "plan_stages": [
+          "FETCH",
+          "SORT",
+          "IXSCAN"
+        ],
+        "median_ms": 28,
+        "runs_ms": [
+          28,
+          23,
+          33,
+          25,
+          40
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 2747,
+        "totalDocsExamined": 2747,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 5,
+        "runs_ms": [
+          5,
+          6,
+          4,
+          4,
+          5
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 186,
+        "totalDocsExamined": 186,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1,
+        "runs_ms": [
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 4235,
+        "totalDocsExamined": 4235,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 26,
+        "runs_ms": [
+          29,
+          24,
+          26,
+          27,
+          24
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop200k",
+    "documents": 200000,
+    "config": "L1_llm",
+    "num_indexes": 6,
+    "index_mb": 45.16,
+    "total_docs_examined": 785091,
+    "sum_median_ms": 1910,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 14598,
+        "totalDocsExamined": 14598,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 99,
+        "runs_ms": [
+          103,
+          132,
+          99,
+          98,
+          91
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 50179,
+        "totalDocsExamined": 50179,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 82,
+        "runs_ms": [
+          82,
+          83,
+          80,
+          79,
+          86
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 10170,
+        "totalDocsExamined": 10170,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 94,
+        "runs_ms": [
+          94,
+          95,
+          90,
+          108,
+          89
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 46458,
+        "totalDocsExamined": 46458,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 102,
+        "runs_ms": [
+          102,
+          93,
+          88,
+          151,
+          102
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 63490,
+        "totalDocsExamined": 63490,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 103,
+        "runs_ms": [
+          102,
+          106,
+          102,
+          105,
+          103
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 5656,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 467,
+        "runs_ms": [
+          467,
+          467,
+          489,
+          455,
+          442
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 2747,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 433,
+        "runs_ms": [
+          461,
+          486,
+          423,
+          427,
+          433
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 186,
+        "totalDocsExamined": 186,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 5,
+        "runs_ms": [
+          6,
+          5,
+          6,
+          5,
+          5
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 4235,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 525,
+        "runs_ms": [
+          503,
+          525,
+          503,
+          528,
+          620
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop200k",
+    "documents": 200000,
+    "config": "L1_timed",
+    "num_indexes": 6,
+    "index_mb": 39.43,
+    "total_docs_examined": 572918,
+    "sum_median_ms": 662,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 14598,
+        "totalDocsExamined": 14598,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 93,
+        "runs_ms": [
+          88,
+          93,
+          93,
+          94,
+          92
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 50179,
+        "totalDocsExamined": 50179,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 87,
+        "runs_ms": [
+          78,
+          88,
+          87,
+          83,
+          87
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 10170,
+        "totalDocsExamined": 10170,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 18,
+        "runs_ms": [
+          17,
+          18,
+          18,
+          17,
+          19
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 46458,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 121,
+        "runs_ms": [
+          136,
+          121,
+          112,
+          117,
+          128
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 63490,
+        "totalDocsExamined": 63490,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 118,
+        "runs_ms": [
+          124,
+          113,
+          118,
+          119,
+          104
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 5656,
+        "totalDocsExamined": 200000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 84,
+        "runs_ms": [
+          85,
+          84,
+          92,
+          84,
+          82
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 2747,
+        "totalDocsExamined": 30050,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 58,
+        "runs_ms": [
+          58,
+          56,
+          60,
+          57,
+          62
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 186,
+        "totalDocsExamined": 186,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 4235,
+        "totalDocsExamined": 4235,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 83,
+        "runs_ms": [
+          83,
+          75,
+          91,
+          94,
+          81
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop500k",
+    "documents": 500000,
+    "config": "B0_no_index",
+    "num_indexes": 0,
+    "index_mb": 0.0,
+    "total_docs_examined": 5000000,
+    "sum_median_ms": 2904,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 36336,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 359,
+        "runs_ms": [
+          323,
+          462,
+          437,
+          359,
+          239
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 124975,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 291,
+        "runs_ms": [
+          291,
+          282,
+          292,
+          306,
+          263
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 25229,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "COLLSCAN"
+        ],
+        "median_ms": 225,
+        "runs_ms": [
+          258,
+          225,
+          219,
+          238,
+          216
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 115572,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 352,
+        "runs_ms": [
+          505,
+          352,
+          328,
+          357,
+          346
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 158880,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 572,
+        "runs_ms": [
+          611,
+          554,
+          572,
+          532,
+          588
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 14067,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 209,
+        "runs_ms": [
+          233,
+          209,
+          215,
+          206,
+          209
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 6816,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 217,
+        "runs_ms": [
+          256,
+          217,
+          202,
+          201,
+          217
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 451,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "COLLSCAN"
+        ],
+        "median_ms": 239,
+        "runs_ms": [
+          221,
+          231,
+          256,
+          239,
+          265
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 10446,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 234,
+        "runs_ms": [
+          234,
+          225,
+          224,
+          268,
+          248
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 206,
+        "runs_ms": [
+          239,
+          206,
+          219,
+          192,
+          186
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop500k",
+    "documents": 500000,
+    "config": "B2_rule_esr",
+    "num_indexes": 10,
+    "index_mb": 110.35,
+    "total_docs_examined": 978715,
+    "sum_median_ms": 2092,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 36336,
+        "totalDocsExamined": 36336,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 91,
+        "runs_ms": [
+          106,
+          91,
+          92,
+          78,
+          74
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 124975,
+        "totalDocsExamined": 124975,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 232,
+        "runs_ms": [
+          279,
+          236,
+          232,
+          222,
+          229
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 25229,
+        "totalDocsExamined": 25229,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 46,
+        "runs_ms": [
+          51,
+          45,
+          42,
+          46,
+          51
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 115572,
+        "totalDocsExamined": 115572,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 257,
+        "runs_ms": [
+          311,
+          263,
+          247,
+          248,
+          257
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 158880,
+        "totalDocsExamined": 158880,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 330,
+        "runs_ms": [
+          428,
+          330,
+          309,
+          316,
+          397
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 14067,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1068,
+        "runs_ms": [
+          1048,
+          1180,
+          1110,
+          1068,
+          1059
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 6816,
+        "totalDocsExamined": 6816,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 14,
+        "runs_ms": [
+          14,
+          12,
+          13,
+          15,
+          14
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 451,
+        "totalDocsExamined": 451,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1,
+        "runs_ms": [
+          1,
+          1,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 10446,
+        "totalDocsExamined": 10446,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 53,
+        "runs_ms": [
+          53,
+          53,
+          58,
+          52,
+          54
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop500k",
+    "documents": 500000,
+    "config": "B2_timed",
+    "num_indexes": 10,
+    "index_mb": 122.05,
+    "total_docs_examined": 581421,
+    "sum_median_ms": 1279,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 36336,
+        "totalDocsExamined": 124975,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 270,
+        "runs_ms": [
+          310,
+          270,
+          296,
+          270,
+          265
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 124975,
+        "totalDocsExamined": 124975,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 230,
+        "runs_ms": [
+          219,
+          230,
+          236,
+          230,
+          243
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 25229,
+        "totalDocsExamined": 25229,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 47,
+        "runs_ms": [
+          49,
+          47,
+          47,
+          62,
+          47
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 115572,
+        "totalDocsExamined": 115572,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 254,
+        "runs_ms": [
+          254,
+          343,
+          272,
+          240,
+          242
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 158880,
+        "totalDocsExamined": 158880,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 322,
+        "runs_ms": [
+          314,
+          318,
+          322,
+          360,
+          342
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 14067,
+        "totalDocsExamined": 14067,
+        "plan_stages": [
+          "FETCH",
+          "SORT",
+          "IXSCAN"
+        ],
+        "median_ms": 82,
+        "runs_ms": [
+          80,
+          78,
+          82,
+          86,
+          137
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 6816,
+        "totalDocsExamined": 6816,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 16,
+        "runs_ms": [
+          14,
+          18,
+          14,
+          16,
+          17
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 451,
+        "totalDocsExamined": 451,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 2,
+        "runs_ms": [
+          2,
+          2,
+          2,
+          4,
+          2
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 10446,
+        "totalDocsExamined": 10446,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 56,
+        "runs_ms": [
+          55,
+          57,
+          56,
+          56,
+          57
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop500k",
+    "documents": 500000,
+    "config": "L1_llm",
+    "num_indexes": 6,
+    "index_mb": 113.04,
+    "total_docs_examined": 1961453,
+    "sum_median_ms": 5370,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 36336,
+        "totalDocsExamined": 36336,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 241,
+        "runs_ms": [
+          249,
+          275,
+          240,
+          230,
+          241
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 124975,
+        "totalDocsExamined": 124975,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 234,
+        "runs_ms": [
+          217,
+          276,
+          287,
+          234,
+          222
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 25229,
+        "totalDocsExamined": 25229,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 260,
+        "runs_ms": [
+          260,
+          237,
+          273,
+          246,
+          279
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 115572,
+        "totalDocsExamined": 115572,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 256,
+        "runs_ms": [
+          264,
+          246,
+          262,
+          256,
+          255
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 158880,
+        "totalDocsExamined": 158880,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 326,
+        "runs_ms": [
+          373,
+          340,
+          301,
+          314,
+          326
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 14067,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1428,
+        "runs_ms": [
+          1515,
+          1332,
+          1428,
+          1343,
+          1471
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 6816,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1189,
+        "runs_ms": [
+          1181,
+          1324,
+          1189,
+          1164,
+          1281
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 451,
+        "totalDocsExamined": 451,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 10,
+        "runs_ms": [
+          10,
+          10,
+          11,
+          10,
+          11
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 10446,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1426,
+        "runs_ms": [
+          1426,
+          1426,
+          1608,
+          1331,
+          1411
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "database": "shop500k",
+    "documents": 500000,
+    "config": "L1_timed",
+    "num_indexes": 6,
+    "index_mb": 99.05,
+    "total_docs_examined": 1431530,
+    "sum_median_ms": 1831,
+    "integrity_ok": true,
+    "queries": [
+      {
+        "id": "Q1",
+        "nReturned": 36336,
+        "totalDocsExamined": 36336,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 288,
+        "runs_ms": [
+          295,
+          288,
+          262,
+          274,
+          295
+        ]
+      },
+      {
+        "id": "Q2",
+        "nReturned": 124975,
+        "totalDocsExamined": 124975,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 251,
+        "runs_ms": [
+          238,
+          251,
+          262,
+          245,
+          251
+        ]
+      },
+      {
+        "id": "Q3",
+        "nReturned": 25229,
+        "totalDocsExamined": 25229,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 47,
+        "runs_ms": [
+          46,
+          48,
+          45,
+          47,
+          55
+        ]
+      },
+      {
+        "id": "Q4",
+        "nReturned": 115572,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 330,
+        "runs_ms": [
+          330,
+          335,
+          315,
+          341,
+          303
+        ]
+      },
+      {
+        "id": "Q5",
+        "nReturned": 158880,
+        "totalDocsExamined": 158880,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 323,
+        "runs_ms": [
+          326,
+          323,
+          314,
+          310,
+          331
+        ]
+      },
+      {
+        "id": "Q6",
+        "nReturned": 14067,
+        "totalDocsExamined": 500000,
+        "plan_stages": [
+          "SORT",
+          "COLLSCAN"
+        ],
+        "median_ms": 229,
+        "runs_ms": [
+          218,
+          236,
+          317,
+          229,
+          220
+        ]
+      },
+      {
+        "id": "Q7",
+        "nReturned": 6816,
+        "totalDocsExamined": 75203,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 164,
+        "runs_ms": [
+          164,
+          164,
+          158,
+          170,
+          164
+        ]
+      },
+      {
+        "id": "Q8",
+        "nReturned": 451,
+        "totalDocsExamined": 451,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 1,
+        "runs_ms": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      {
+        "id": "Q9",
+        "nReturned": 10446,
+        "totalDocsExamined": 10446,
+        "plan_stages": [
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 198,
+        "runs_ms": [
+          198,
+          222,
+          186,
+          239,
+          193
+        ]
+      },
+      {
+        "id": "Q10",
+        "nReturned": 10,
+        "totalDocsExamined": 10,
+        "plan_stages": [
+          "LIMIT",
+          "FETCH",
+          "IXSCAN"
+        ],
+        "median_ms": 0,
+        "runs_ms": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+]
