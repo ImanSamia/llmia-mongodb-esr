@@ -1,0 +1,75 @@
+2026-12-13 16:27:46,239 - log - WARNING - Can not find ddl for table hypopg_list_indexes
+2026-12-13 16:27:46,258 - log - WARNING - Can not find ddl for table region
+2026-12-13 16:27:46,279 - log - WARNING - Can not find ddl for table nation
+2026-12-13 16:27:46,306 - log - WARNING - Can not find ddl for table part
+2026-12-13 16:27:46,329 - log - WARNING - Can not find ddl for table supplier
+2026-12-13 16:27:46,367 - log - WARNING - Can not find ddl for table partsupp
+2026-12-13 16:27:46,394 - log - WARNING - Can not find ddl for table customer
+2026-12-13 16:27:46,455 - log - WARNING - Can not find ddl for table orders
+2026-12-13 16:27:46,557 - log - WARNING - Can not find ddl for table lineitem
+2026-12-13 16:27:46,561 - log - INFO - * Get workload
+2026-12-13 16:27:49,314 - log - INFO - * Finish workload parsing
+2026-12-13 16:27:49,315 - log - INFO - * Get workload info
+2026-12-13 16:27:49,316 - log - INFO - * Get counts info
+2026-12-13 16:27:49,318 - log - INFO - * Get NDVs
+2026-12-13 16:27:49,345 - log - INFO - Default Cost is 373393.49999999994 with 0 used indexes. [Existing Indexes Number : 0]
+2026-12-13 16:27:49,379 - log - INFO - -----------------------------------------------------------------------------
+2026-12-13 16:27:49,379 - log - INFO - [Model: gemini-4-hydrogen][Mode: index_infer] Temperature: 0.8, Samples_N: 2, Iterations: 1
+2026-12-13 16:27:49,380 - log - INFO - * Demonstration Match --> cos
+2026-12-13 16:27:49,381 - log - INFO - Demonstration Matching [4]...
+2026-12-13 16:27:49,614 - log - INFO - * demos_id --> ['demos_307', 'demos_86']
+2026-12-13 16:27:49,617 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 16:27:49,618 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 16:27:49,619 - log - INFO - ** Now is the 0th recommendation.
+2026-12-13 16:28:23,075 - log - INFO - -- Input Sequence Length is 16453 --
+2026-12-13 16:28:23,076 - log - INFO - -- Model ``GEMINI-4-HYDROGEN`` Inference [Sequence Length : 16453] ...
+2026-12-13 16:30:48,180 - log - INFO - [CM_index_infer] Recommendations' Number is 3
+2026-12-13 16:30:48,275 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 16:30:48,276 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-13 16:30:48,280 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 16:30:48,283 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey, ps_suppkey) ;
+2026-12-13 16:30:48,283 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey, l_suppkey) ;
+2026-12-13 16:30:48,286 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 16:30:48,376 - log - INFO - * the 0th estimated cost is 268021.06
+2026-12-13 16:30:48,379 - log - INFO - * the 1th estimated cost is 195558.26
+2026-12-13 16:30:48,382 - log - INFO - * the 2th estimated cost is 195558.26
+2026-12-13 16:30:48,451 - log - INFO - [CM_index_infer] Current Best Estimated Cost is 195558.26 [1]
+2026-12-13 16:30:48,464 - log - INFO - * Historical Costs Fluctuation : ['default cost', 'reduce 47.63% than default cost']
+2026-12-13 16:30:48,464 - log - INFO - * Historical Recommended Indexes Length : [0, 13]
+2026-12-13 16:30:48,465 - log - INFO - * Historical Recommended Used Indexes Length : [0, 13]
+2026-12-13 16:30:48,465 - log - INFO - -- Online Recommendation Time is 180.77297139167786.
+2026-12-13 16:30:48,465 - log - INFO - -----------------------------------------------------------------------------
+2026-12-13 16:30:48,470 - log - INFO - -- What-if Cost Evaluation --
+2026-12-13 16:30:48,507 - log - INFO - * Default Execution Time is 373393.49999999994 with Current Execution Cost 373393.49999999994.
+2026-12-13 16:30:48,507 - log - INFO - ** Updating indexes set ... 
+2026-12-13 16:30:48,508 - log - INFO - * Current Indexes Definition (26) :
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX supplier_s_nationkey_idx ON supplier (s_nationkey) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX customer_c_nationkey_idx ON customer (c_nationkey) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX supplier_s_address_idx ON supplier (s_address) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX customer_c_custkey_idx ON customer (c_custkey) ;
+2026-12-13 16:30:48,508 - log - INFO -       CREATE INDEX customer_c_acctbal_idx ON customer (c_acctbal) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX supplier_s_suppkey_idx ON supplier (s_suppkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX part_p_partkey_idx ON part (p_partkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX partsupp_ps_suppkey_idx ON partsupp (ps_suppkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX orders_o_orderdate_idx ON orders (o_orderdate) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX orders_o_orderdate_idx ON orders (o_orderdate) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX customer_c_custkey_idx ON customer (c_custkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX customer_c_nationkey_idx ON customer (c_nationkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX partsupp_ps_suppkey_idx ON partsupp (ps_suppkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX supplier_s_nationkey_idx ON supplier (s_nationkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX part_p_partkey_idx ON part (p_partkey) ;
+2026-12-13 16:30:48,509 - log - INFO -       CREATE INDEX supplier_s_address_idx ON supplier (s_address) ;
+2026-12-13 16:30:48,510 - log - INFO -       CREATE INDEX supplier_s_suppkey_idx ON supplier (s_suppkey) ;
+2026-12-13 16:30:48,510 - log - INFO -       CREATE INDEX customer_c_acctbal_idx ON customer (c_acctbal) ;
+2026-12-13 16:30:48,586 - log - INFO - **** This is the Best Estimated Result. ****
+2026-12-13 16:30:48,586 - log - INFO - * the Execution Time of the Best Recommendation Result in the 1th iteration is 195558.26.
+2026-12-13 16:30:48,586 - log - INFO - * the Cost Reduction of the Best Recommendation Result in the 1th iteration is reduced by 47.63%%.
+2026-12-13 16:30:48,587 - log - INFO - ** Finished the Whole Evaluation **

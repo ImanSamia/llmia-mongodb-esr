@@ -1,0 +1,64 @@
+2026-12-13 16:56:41,661 - log - WARNING - Can not find ddl for table hypopg_list_indexes
+2026-12-13 16:56:41,713 - log - WARNING - Can not find ddl for table region
+2026-12-13 16:56:41,758 - log - WARNING - Can not find ddl for table nation
+2026-12-13 16:56:41,835 - log - WARNING - Can not find ddl for table part
+2026-12-13 16:56:41,884 - log - WARNING - Can not find ddl for table supplier
+2026-12-13 16:56:42,096 - log - WARNING - Can not find ddl for table partsupp
+2026-12-13 16:56:42,177 - log - WARNING - Can not find ddl for table customer
+2026-12-13 16:56:42,498 - log - WARNING - Can not find ddl for table orders
+2026-12-13 16:56:42,736 - log - WARNING - Can not find ddl for table lineitem
+2026-12-13 16:56:42,740 - log - INFO - * Get workload
+2026-12-13 16:56:49,107 - log - INFO - * Finish workload parsing
+2026-12-13 16:56:49,108 - log - INFO - * Get workload info
+2026-12-13 16:56:49,112 - log - INFO - * Get counts info
+2026-12-13 16:56:49,115 - log - INFO - * Get NDVs
+2026-12-13 16:56:49,196 - log - INFO - Default Cost is 373393.49999999994 with 0 used indexes. [Existing Indexes Number : 0]
+2026-12-13 16:56:49,297 - log - INFO - -----------------------------------------------------------------------------
+2026-12-13 16:56:49,298 - log - INFO - [Model: gemini-4-hydrogen][Mode: index_infer] Temperature: 0.8, Samples_N: 8, Iterations: 4
+2026-12-13 16:56:49,299 - log - INFO - * Demonstration Match --> cos
+2026-12-13 16:56:49,300 - log - INFO - Demonstration Matching [4]...
+2026-12-13 16:56:49,860 - log - INFO - * demos_id --> ['demos_307', 'demos_86']
+2026-12-13 16:56:49,864 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 16:56:49,865 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 16:56:49,867 - log - INFO - ** Now is the 0th recommendation.
+2026-12-13 16:56:50,508 - log - INFO - -- Input Sequence Length is 16453 --
+2026-12-13 16:56:50,509 - log - INFO - -- Model ``GEMINI-4-HYDROGEN`` Inference [Sequence Length : 16453] ...
+2026-12-13 17:13:01,976 - log - INFO -    sample 6: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:14:03,633 - log - INFO -    sample 6: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:17:38,466 - log - INFO -    sample 7: LLM call failed (InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]), retrying in 60 s
+2026-12-13 17:18:40,209 - log - INFO -    sample 7: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:19:42,077 - log - INFO -    sample 7: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:20:42,371 - log - INFO - [CM_index_infer] Recommendations' Number is 8
+2026-12-13 17:20:42,941 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 17:20:42,944 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 17:20:42,954 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 17:20:42,996 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 17:20:43,020 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderdate_idx ON orders (o_orderdate) ;
+2026-12-13 17:20:43,028 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-13 17:20:43,033 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX part_p_partkey_idx ON part (p_partkey) ;
+2026-12-13 17:20:43,037 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-13 17:20:43,069 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 17:20:43,106 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-13 17:20:43,136 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_l_suppkey_idx ON lineitem (l_partkey,l_suppkey) ;
+2026-12-13 17:20:43,149 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_partkey_idx ON lineitem (l_partkey) ;
+2026-12-13 17:20:43,153 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_orderkey_idx ON lineitem (l_orderkey) ;
+2026-12-13 17:20:43,282 - log - INFO - * the 4th estimated cost is 215792.84000000003
+2026-12-13 17:20:43,304 - log - INFO - * the 2th estimated cost is 195510.54
+2026-12-13 17:20:43,305 - log - INFO - * the 0th estimated cost is 195505.6
+2026-12-13 17:20:43,326 - log - INFO - * the 1th estimated cost is 219911.79000000004
+2026-12-13 17:20:43,373 - log - INFO - * the 5th estimated cost is 195563.2
+2026-12-13 17:20:43,380 - log - INFO - * the 3th estimated cost is 219950.05000000002
+2026-12-13 17:20:43,429 - log - INFO - * the 6th estimated cost is 219997.59000000003
+2026-12-13 17:20:43,462 - log - INFO - * the 7th estimated cost is 195487.56000000003
+2026-12-13 17:20:43,549 - log - INFO - [CM_index_infer] Current Best Estimated Cost is 195487.56000000003 [7]
+2026-12-13 17:20:43,607 - log - INFO - * Demonstration Match --> cos
+2026-12-13 17:20:43,608 - log - INFO - Demonstration Matching [4]...
+2026-12-13 17:20:46,995 - log - INFO - * demos_id --> ['demos_307', 'demos_86']
+2026-12-13 17:20:47,000 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 17:20:47,002 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-13 17:20:47,004 - log - INFO - ** Now is the 1th recommendation.
+2026-12-13 17:20:47,128 - log - INFO - -- Input Sequence Length is 17127 --
+2026-12-13 17:20:47,133 - log - INFO - -- Model ``GEMINI-4-HYDROGEN`` Inference [Sequence Length : 17127] ...
+2026-12-13 17:20:48,860 - log - INFO -    sample 0: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:21:50,648 - log - INFO -    sample 0: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-13 17:22:53,005 - log - INFO -    sample 0: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s

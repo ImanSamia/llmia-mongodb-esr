@@ -1,0 +1,54 @@
+diff --git a/main.py b/main.py
+index 8249698..34aeae3 100644
+--- a/main.py
++++ b/main.py
+@@ -228,20 +228,35 @@ def GPT_whatif(args, input_info, recommend_demos, iter_idx, time_str, logger) :
+         api_key = api_key, 
+         base_url = base_url
+     )
+-    completion = client.chat.completions.create(
+-        model = model_name,
+-        messages = [
+-            {"role": "system", "content": system_mes},
+-            {"role": "user", "content": usr_mes}
+-        ],
+-        temperature = temperature,
+-        n = num_of_samples
+-    )
+-    # temperature, top_p
+-    if type(completion) == str : 
+-        print(completion)
+-        exit()
+-    llm_mess = completion.choices
++        # MODIFIED for Gemini (SEG2102 reproduction): Gemini rejects n > 1,
++    # so we make one call per sample. With temperature 0.8 each call is an
++    # independent sample, equivalent to n = num_of_samples in one call.
++    import time as _time
++    llm_mess = []
++    for s in range(num_of_samples):
++        if s > 0 :
++            _time.sleep(60)  # free tier: pause so we stay under the per-minute token limit
++        completion = None
++        for attempt in range(3):
++            try:
++                completion = client.chat.completions.create(
++                    model = model_name,
++                    messages = [
++                        {"role": "system", "content": system_mes},
++                        {"role": "user", "content": usr_mes}
++                    ],
++                    temperature = temperature
++                )
++                break
++            except Exception as e:
++                logger.info(f"   sample {s}: LLM call failed ({type(e).__name__}: {str(e)[:200]}), retrying in 60 s")
++                _time.sleep(60)
++        if completion is None:
++            continue  # skip this sample after 5 failed attempts
++        if type(completion) == str :
++            print(completion)
++            exit()
++        llm_mess.extend(completion.choices)
+     len_llm_mess = len(llm_mess)
+     
+     recom_indexes = [] # CREATE INDEX Queries
