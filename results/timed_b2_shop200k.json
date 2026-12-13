@@ -136,15 +136,15 @@
         1
       ],
       [
-        "total",
-        -1
-      ],
-      [
         "customer.city",
         1
       ],
       [
         "status",
+        1
+      ],
+      [
+        "total",
         1
       ]
     ],
@@ -195,7 +195,7 @@
     [
       [
         "orderDate",
-        -1
+        1
       ],
       [
         "total",
@@ -259,27 +259,27 @@
       ]
     ]
   ],
-  "start_ms": 843,
-  "final_ms": 430,
+  "start_ms": 1346,
+  "final_ms": 438,
   "start_per_query": {
-    "Q1": 31,
-    "Q2": 93,
-    "Q3": 17,
-    "Q4": 109,
-    "Q5": 130,
-    "Q6": 431,
-    "Q7": 5,
-    "Q8": 1,
-    "Q9": 26,
+    "Q1": 59,
+    "Q2": 141,
+    "Q3": 44,
+    "Q4": 162,
+    "Q5": 196,
+    "Q6": 700,
+    "Q7": 10,
+    "Q8": 2,
+    "Q9": 32,
     "Q10": 0
   },
   "final_per_query": {
-    "Q1": 94,
+    "Q1": 95,
     "Q2": 78,
-    "Q3": 17,
+    "Q3": 16,
     "Q4": 86,
-    "Q5": 103,
-    "Q6": 24,
+    "Q5": 108,
+    "Q6": 27,
     "Q7": 5,
     "Q8": 1,
     "Q9": 22,
@@ -325,9 +325,9 @@
           1
         ]
       ],
-      "ms_before": 843,
-      "ms_after": 832,
-      "accepted": false
+      "ms_before": 1346,
+      "ms_after": 957,
+      "accepted": true
     },
     {
       "index": 0,
@@ -368,9 +368,9 @@
           1
         ]
       ],
-      "ms_before": 843,
-      "ms_after": 842,
-      "accepted": false
+      "ms_before": 957,
+      "ms_after": 834,
+      "accepted": true
     },
     {
       "index": 0,
@@ -411,8 +411,8 @@
           1
         ]
       ],
-      "ms_before": 843,
-      "ms_after": 827,
+      "ms_before": 834,
+      "ms_after": 915,
       "accepted": false
     },
     {
@@ -454,8 +454,8 @@
           1
         ]
       ],
-      "ms_before": 843,
-      "ms_after": 885,
+      "ms_before": 834,
+      "ms_after": 1032,
       "accepted": false
     },
     {
@@ -497,9 +497,9 @@
           1
         ]
       ],
-      "ms_before": 843,
-      "ms_after": 806,
-      "accepted": true
+      "ms_before": 834,
+      "ms_after": 1007,
+      "accepted": false
     },
     {
       "index": 0,
@@ -540,8 +540,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 874,
+      "ms_before": 834,
+      "ms_after": 1039,
       "accepted": false
     },
     {
@@ -583,8 +583,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 816,
+      "ms_before": 834,
+      "ms_after": 1199,
       "accepted": false
     },
     {
@@ -626,8 +626,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 856,
+      "ms_before": 834,
+      "ms_after": 1234,
       "accepted": false
     },
     {
@@ -669,8 +669,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1015,
+      "ms_before": 834,
+      "ms_after": 1867,
       "accepted": false
     },
     {
@@ -695,8 +695,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 806,
-      "ms_after": 980,
+      "ms_before": 834,
+      "ms_after": 1052,
       "accepted": false
     },
     {
@@ -722,8 +722,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1758,
+      "ms_before": 834,
+      "ms_after": 2231,
       "accepted": false
     },
     {
@@ -749,8 +749,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1542,
+      "ms_before": 834,
+      "ms_after": 1867,
       "accepted": false
     },
     {
@@ -776,8 +776,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 839,
+      "ms_before": 834,
+      "ms_after": 1101,
       "accepted": false
     },
     {
@@ -794,8 +794,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 806,
-      "ms_after": 1714,
+      "ms_before": 834,
+      "ms_after": 1805,
       "accepted": false
     },
     {
@@ -821,8 +821,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 970,
+      "ms_before": 834,
+      "ms_after": 1176,
       "accepted": false
     },
     {
@@ -848,8 +848,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 933,
+      "ms_before": 834,
+      "ms_after": 1167,
       "accepted": false
     },
     {
@@ -875,8 +875,8 @@
           -1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 912,
+      "ms_before": 834,
+      "ms_after": 927,
       "accepted": false
     },
     {
@@ -893,8 +893,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 806,
-      "ms_after": 933,
+      "ms_before": 834,
+      "ms_after": 1164,
       "accepted": false
     },
     {
@@ -928,8 +928,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1162,
+      "ms_before": 834,
+      "ms_after": 1602,
       "accepted": false
     },
     {
@@ -963,8 +963,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1152,
+      "ms_before": 834,
+      "ms_after": 1682,
       "accepted": false
     },
     {
@@ -998,8 +998,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1246,
+      "ms_before": 834,
+      "ms_after": 1581,
       "accepted": false
     },
     {
@@ -1033,8 +1033,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1237,
+      "ms_before": 834,
+      "ms_after": 1519,
       "accepted": false
     },
     {
@@ -1068,8 +1068,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1117,
+      "ms_before": 834,
+      "ms_after": 1484,
       "accepted": false
     },
     {
@@ -1103,8 +1103,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1483,
+      "ms_before": 834,
+      "ms_after": 1471,
       "accepted": false
     },
     {
@@ -1138,8 +1138,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1274,
+      "ms_before": 834,
+      "ms_after": 1442,
       "accepted": false
     },
     {
@@ -1160,8 +1160,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 806,
-      "ms_after": 1329,
+      "ms_before": 834,
+      "ms_after": 1366,
       "accepted": false
     },
     {
@@ -1187,8 +1187,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1166,
+      "ms_before": 834,
+      "ms_after": 1474,
       "accepted": false
     },
     {
@@ -1214,8 +1214,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 1475,
+      "ms_before": 834,
+      "ms_after": 1647,
       "accepted": false
     },
     {
@@ -1232,8 +1232,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 806,
-      "ms_after": 1540,
+      "ms_before": 834,
+      "ms_after": 1453,
       "accepted": false
     },
     {
@@ -1259,8 +1259,8 @@
           1
         ]
       ],
-      "ms_before": 806,
-      "ms_after": 459,
+      "ms_before": 834,
+      "ms_after": 550,
       "accepted": true
     },
     {
@@ -1286,9 +1286,9 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 484,
-      "accepted": false
+      "ms_before": 550,
+      "ms_after": 460,
+      "accepted": true
     },
     {
       "index": 5,
@@ -1313,8 +1313,8 @@
           -1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 447,
+      "ms_before": 460,
+      "ms_after": 502,
       "accepted": false
     },
     {
@@ -1340,8 +1340,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 884,
+      "ms_before": 460,
+      "ms_after": 1059,
       "accepted": false
     },
     {
@@ -1358,8 +1358,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 459,
-      "ms_after": 482,
+      "ms_before": 460,
+      "ms_after": 628,
       "accepted": false
     },
     {
@@ -1393,8 +1393,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 482,
+      "ms_before": 460,
+      "ms_after": 688,
       "accepted": false
     },
     {
@@ -1428,8 +1428,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 519,
+      "ms_before": 460,
+      "ms_after": 740,
       "accepted": false
     },
     {
@@ -1463,103 +1463,103 @@
           1
         ]
       ],
-      "ms_before": 459,
+      "ms_before": 460,
+      "ms_after": 719,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q6",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "orderDate",
+          1
+        ],
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ]
+      ],
+      "ms_before": 460,
+      "ms_after": 538,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "reorder for Q10",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          1
+        ]
+      ],
+      "ms_before": 460,
+      "ms_after": 457,
+      "accepted": false
+    },
+    {
+      "index": 6,
+      "change": "drop",
+      "before": [
+        [
+          "customer.city",
+          1
+        ],
+        [
+          "customer.tier",
+          1
+        ],
+        [
+          "orderDate",
+          -1
+        ]
+      ],
+      "after": null,
+      "ms_before": 460,
       "ms_after": 513,
       "accepted": false
     },
     {
-      "index": 6,
-      "change": "reorder for Q6",
-      "before": [
-        [
-          "customer.city",
-          1
-        ],
-        [
-          "customer.tier",
-          1
-        ],
-        [
-          "orderDate",
-          -1
-        ]
-      ],
-      "after": [
-        [
-          "orderDate",
-          1
-        ],
-        [
-          "customer.city",
-          1
-        ],
-        [
-          "customer.tier",
-          1
-        ]
-      ],
-      "ms_before": 459,
-      "ms_after": 498,
-      "accepted": false
-    },
-    {
-      "index": 6,
-      "change": "reorder for Q10",
-      "before": [
-        [
-          "customer.city",
-          1
-        ],
-        [
-          "customer.tier",
-          1
-        ],
-        [
-          "orderDate",
-          -1
-        ]
-      ],
-      "after": [
-        [
-          "customer.city",
-          1
-        ],
-        [
-          "customer.tier",
-          1
-        ],
-        [
-          "orderDate",
-          1
-        ]
-      ],
-      "ms_before": 459,
-      "ms_after": 462,
-      "accepted": false
-    },
-    {
-      "index": 6,
-      "change": "drop",
-      "before": [
-        [
-          "customer.city",
-          1
-        ],
-        [
-          "customer.tier",
-          1
-        ],
-        [
-          "orderDate",
-          -1
-        ]
-      ],
-      "after": null,
-      "ms_before": 459,
-      "ms_after": 546,
-      "accepted": false
-    },
-    {
       "index": 7,
       "change": "reorder for Q1",
       "before": [
@@ -1590,8 +1590,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 495,
+      "ms_before": 460,
+      "ms_after": 474,
       "accepted": false
     },
     {
@@ -1625,8 +1625,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 498,
+      "ms_before": 460,
+      "ms_after": 463,
       "accepted": false
     },
     {
@@ -1660,8 +1660,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 1013,
+      "ms_before": 460,
+      "ms_after": 1002,
       "accepted": false
     },
     {
@@ -1695,8 +1695,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 1112,
+      "ms_before": 460,
+      "ms_after": 952,
       "accepted": false
     },
     {
@@ -1730,8 +1730,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 475,
+      "ms_before": 460,
+      "ms_after": 483,
       "accepted": false
     },
     {
@@ -1752,8 +1752,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 459,
-      "ms_after": 471,
+      "ms_before": 460,
+      "ms_after": 459,
       "accepted": false
     },
     {
@@ -1795,8 +1795,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 721,
+      "ms_before": 460,
+      "ms_after": 638,
       "accepted": false
     },
     {
@@ -1838,8 +1838,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 732,
+      "ms_before": 460,
+      "ms_after": 617,
       "accepted": false
     },
     {
@@ -1881,8 +1881,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 642,
+      "ms_before": 460,
+      "ms_after": 641,
       "accepted": false
     },
     {
@@ -1924,8 +1924,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 705,
+      "ms_before": 460,
+      "ms_after": 612,
       "accepted": false
     },
     {
@@ -1967,8 +1967,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 1516,
+      "ms_before": 460,
+      "ms_after": 1584,
       "accepted": false
     },
     {
@@ -2010,8 +2010,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 834,
+      "ms_before": 460,
+      "ms_after": 617,
       "accepted": false
     },
     {
@@ -2053,8 +2053,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 970,
+      "ms_before": 460,
+      "ms_after": 614,
       "accepted": false
     },
     {
@@ -2096,8 +2096,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 503,
+      "ms_before": 460,
+      "ms_after": 528,
       "accepted": false
     },
     {
@@ -2122,8 +2122,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 459,
-      "ms_after": 577,
+      "ms_before": 460,
+      "ms_after": 576,
       "accepted": false
     },
     {
@@ -2149,8 +2149,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 451,
+      "ms_before": 460,
+      "ms_after": 462,
       "accepted": false
     },
     {
@@ -2176,8 +2176,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 835,
+      "ms_before": 460,
+      "ms_after": 837,
       "accepted": false
     },
     {
@@ -2203,8 +2203,8 @@
           1
         ]
       ],
-      "ms_before": 459,
-      "ms_after": 1173,
+      "ms_before": 460,
+      "ms_after": 820,
       "accepted": false
     },
     {
@@ -2221,8 +2221,8 @@
         ]
       ],
       "after": null,
-      "ms_before": 459,
-      "ms_after": 502,
+      "ms_before": 460,
+      "ms_after": 496,
       "accepted": false
     }
   ]

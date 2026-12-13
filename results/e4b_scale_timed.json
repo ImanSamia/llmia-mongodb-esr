@@ -6,7 +6,7 @@
     "num_indexes": 0,
     "index_mb": 0.0,
     "total_docs_examined": 2000000,
-    "sum_median_ms": 1046,
+    "sum_median_ms": 1028,
     "integrity_ok": true,
     "queries": [
       {
@@ -17,13 +17,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 102,
+        "median_ms": 96,
         "runs_ms": [
-          106,
+          94,
+          105,
           96,
-          96,
-          104,
-          102
+          100,
+          93
         ]
       },
       {
@@ -34,13 +34,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 116,
+        "median_ms": 104,
         "runs_ms": [
-          109,
-          116,
-          102,
-          120,
-          146
+          104,
+          104,
+          101,
+          110,
+          112
         ]
       },
       {
@@ -50,13 +50,13 @@
         "plan_stages": [
           "COLLSCAN"
         ],
-        "median_ms": 80,
+        "median_ms": 78,
         "runs_ms": [
-          79,
+          86,
+          78,
+          75,
           81,
-          77,
-          88,
-          80
+          77
         ]
       },
       {
@@ -67,13 +67,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 107,
+        "median_ms": 109,
         "runs_ms": [
-          106,
-          131,
-          106,
-          107,
-          119
+          108,
+          110,
+          109,
+          109,
+          109
         ]
       },
       {
@@ -84,13 +84,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 202,
+        "median_ms": 195,
         "runs_ms": [
-          185,
-          202,
-          219,
-          238,
-          188
+          195,
+          188,
+          214,
+          191,
+          218
         ]
       },
       {
@@ -101,13 +101,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 82,
+        "median_ms": 95,
         "runs_ms": [
-          87,
+          83,
           79,
-          81,
-          82,
-          83
+          178,
+          95,
+          97
         ]
       },
       {
@@ -118,13 +118,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 83,
+        "median_ms": 77,
         "runs_ms": [
-          119,
-          86,
-          83,
-          78,
-          76
+          77,
+          79,
+          76,
+          77,
+          82
         ]
       },
       {
@@ -134,13 +134,13 @@
         "plan_stages": [
           "COLLSCAN"
         ],
-        "median_ms": 94,
+        "median_ms": 89,
         "runs_ms": [
-          117,
-          122,
-          91,
-          94,
-          93
+          95,
+          87,
+          103,
+          89,
+          89
         ]
       },
       {
@@ -151,13 +151,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 91,
+        "median_ms": 94,
         "runs_ms": [
-          101,
-          89,
+          94,
           91,
-          89,
-          111
+          112,
+          91,
+          96
         ]
       },
       {
@@ -168,13 +168,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 89,
+        "median_ms": 91,
         "runs_ms": [
           82,
-          89,
-          93,
-          92,
-          81
+          75,
+          98,
+          102,
+          91
         ]
       }
     ]
@@ -186,7 +186,7 @@
     "num_indexes": 10,
     "index_mb": 44.09,
     "total_docs_examined": 392073,
-    "sum_median_ms": 729,
+    "sum_median_ms": 744,
     "integrity_ok": true,
     "queries": [
       {
@@ -197,13 +197,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 28,
+        "median_ms": 30,
         "runs_ms": [
           30,
+          30,
+          48,
           27,
-          28,
-          31,
-          26
+          29
         ]
       },
       {
@@ -214,13 +214,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 82,
+        "median_ms": 79,
         "runs_ms": [
-          82,
-          80,
           85,
-          84,
-          77
+          71,
+          71,
+          80,
+          79
         ]
       },
       {
@@ -233,11 +233,11 @@
         ],
         "median_ms": 16,
         "runs_ms": [
-          20,
-          15,
           16,
           16,
-          16
+          16,
+          14,
+          25
         ]
       },
       {
@@ -248,13 +248,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 89,
+        "median_ms": 94,
         "runs_ms": [
-          90,
-          89,
+          85,
           94,
-          82,
-          85
+          94,
+          99,
+          96
         ]
       },
       {
@@ -265,13 +265,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 104,
+        "median_ms": 113,
         "runs_ms": [
-          104,
-          104,
-          102,
-          110,
-          100
+          113,
+          116,
+          107,
+          108,
+          114
         ]
       },
       {
@@ -282,13 +282,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 381,
+        "median_ms": 385,
         "runs_ms": [
-          480,
-          375,
-          377,
-          381,
-          384
+          493,
+          389,
+          374,
+          385,
+          385
         ]
       },
       {
@@ -301,11 +301,11 @@
         ],
         "median_ms": 5,
         "runs_ms": [
-          7,
-          5,
           5,
           6,
-          5
+          5,
+          4,
+          6
         ]
       },
       {
@@ -333,13 +333,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 23,
+        "median_ms": 21,
         "runs_ms": [
           22,
           21,
-          24,
           23,
-          29
+          21,
+          21
         ]
       },
       {
@@ -369,7 +369,7 @@
     "num_indexes": 10,
     "index_mb": 48.32,
     "total_docs_examined": 233310,
-    "sum_median_ms": 467,
+    "sum_median_ms": 456,
     "integrity_ok": true,
     "queries": [
       {
@@ -380,13 +380,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 100,
+        "median_ms": 98,
         "runs_ms": [
-          98,
-          104,
-          100,
+          93,
           92,
-          117
+          101,
+          98,
+          98
         ]
       },
       {
@@ -397,13 +397,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 98,
+        "median_ms": 80,
         "runs_ms": [
-          79,
-          124,
-          96,
-          98,
-          103
+          97,
+          81,
+          80,
+          77,
+          79
         ]
       },
       {
@@ -416,11 +416,11 @@
         ],
         "median_ms": 17,
         "runs_ms": [
-          16,
-          18,
-          20,
           17,
-          16
+          16,
+          16,
+          19,
+          21
         ]
       },
       {
@@ -431,13 +431,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 87,
+        "median_ms": 93,
         "runs_ms": [
-          91,
-          92,
-          87,
+          93,
+          95,
           86,
-          85
+          98,
+          89
         ]
       },
       {
@@ -448,13 +448,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 105,
+        "median_ms": 106,
         "runs_ms": [
-          107,
-          102,
-          104,
+          98,
+          109,
           105,
-          107
+          106,
+          108
         ]
       },
       {
@@ -466,13 +466,13 @@
           "SORT",
           "IXSCAN"
         ],
-        "median_ms": 28,
+        "median_ms": 33,
         "runs_ms": [
-          28,
-          23,
+          31,
+          44,
           33,
-          25,
-          40
+          31,
+          39
         ]
       },
       {
@@ -485,11 +485,11 @@
         ],
         "median_ms": 5,
         "runs_ms": [
+          13,
           5,
           6,
-          4,
-          4,
-          5
+          5,
+          4
         ]
       },
       {
@@ -500,13 +500,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 1,
+        "median_ms": 0,
         "runs_ms": [
           1,
           1,
           0,
           0,
-          1
+          0
         ]
       },
       {
@@ -517,13 +517,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 26,
+        "median_ms": 24,
         "runs_ms": [
-          29,
           24,
-          26,
-          27,
-          24
+          24,
+          28,
+          23,
+          33
         ]
       },
       {
@@ -553,7 +553,7 @@
     "num_indexes": 6,
     "index_mb": 45.16,
     "total_docs_examined": 785091,
-    "sum_median_ms": 1910,
+    "sum_median_ms": 1997,
     "integrity_ok": true,
     "queries": [
       {
@@ -564,13 +564,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 99,
+        "median_ms": 96,
         "runs_ms": [
-          103,
-          132,
-          99,
+          91,
           98,
-          91
+          98,
+          92,
+          96
         ]
       },
       {
@@ -581,13 +581,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 82,
+        "median_ms": 88,
         "runs_ms": [
-          82,
-          83,
-          80,
-          79,
-          86
+          81,
+          88,
+          94,
+          87,
+          95
         ]
       },
       {
@@ -598,13 +598,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 94,
+        "median_ms": 92,
         "runs_ms": [
-          94,
+          97,
+          92,
           95,
-          90,
-          108,
-          89
+          88,
+          90
         ]
       },
       {
@@ -615,13 +615,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 102,
+        "median_ms": 93,
         "runs_ms": [
-          102,
           93,
           88,
-          151,
-          102
+          87,
+          153,
+          110
         ]
       },
       {
@@ -632,12 +632,12 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 103,
+        "median_ms": 109,
         "runs_ms": [
-          102,
-          106,
-          102,
+          121,
+          115,
           105,
+          109,
           103
         ]
       },
@@ -649,13 +649,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 467,
+        "median_ms": 502,
         "runs_ms": [
-          467,
-          467,
-          489,
-          455,
-          442
+          630,
+          502,
+          491,
+          484,
+          559
         ]
       },
       {
@@ -666,13 +666,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 433,
+        "median_ms": 439,
         "runs_ms": [
-          461,
+          454,
+          439,
+          438,
           486,
-          423,
-          427,
-          433
+          410
         ]
       },
       {
@@ -685,11 +685,11 @@
         ],
         "median_ms": 5,
         "runs_ms": [
-          6,
           5,
           6,
           5,
-          5
+          5,
+          6
         ]
       },
       {
@@ -700,13 +700,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 525,
+        "median_ms": 573,
         "runs_ms": [
-          503,
-          525,
-          503,
-          528,
-          620
+          573,
+          514,
+          699,
+          510,
+          576
         ]
       },
       {
@@ -734,9 +734,9 @@
     "documents": 200000,
     "config": "L1_timed",
     "num_indexes": 6,
-    "index_mb": 39.43,
-    "total_docs_examined": 572918,
-    "sum_median_ms": 662,
+    "index_mb": 41.26,
+    "total_docs_examined": 407458,
+    "sum_median_ms": 1088,
     "integrity_ok": true,
     "queries": [
       {
@@ -747,13 +747,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 93,
+        "median_ms": 111,
         "runs_ms": [
-          88,
-          93,
-          93,
-          94,
-          92
+          113,
+          111,
+          95,
+          170,
+          107
         ]
       },
       {
@@ -764,13 +764,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 87,
+        "median_ms": 100,
         "runs_ms": [
-          78,
-          88,
-          87,
-          83,
-          87
+          93,
+          100,
+          92,
+          113,
+          113
         ]
       },
       {
@@ -781,30 +781,30 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 18,
+        "median_ms": 96,
         "runs_ms": [
-          17,
-          18,
-          18,
-          17,
-          19
+          107,
+          107,
+          92,
+          93,
+          96
         ]
       },
       {
         "id": "Q4",
         "nReturned": 46458,
-        "totalDocsExamined": 200000,
+        "totalDocsExamined": 46458,
         "plan_stages": [
-          "SORT",
-          "COLLSCAN"
+          "FETCH",
+          "IXSCAN"
         ],
-        "median_ms": 121,
+        "median_ms": 92,
         "runs_ms": [
-          136,
-          121,
-          112,
-          117,
-          128
+          92,
+          84,
+          93,
+          84,
+          116
         ]
       },
       {
@@ -817,45 +817,46 @@
         ],
         "median_ms": 118,
         "runs_ms": [
-          124,
-          113,
+          111,
+          123,
+          129,
           118,
-          119,
-          104
+          108
         ]
       },
       {
         "id": "Q6",
         "nReturned": 5656,
-        "totalDocsExamined": 200000,
+        "totalDocsExamined": 5656,
         "plan_stages": [
+          "FETCH",
           "SORT",
-          "COLLSCAN"
+          "IXSCAN"
         ],
-        "median_ms": 84,
+        "median_ms": 18,
         "runs_ms": [
-          85,
-          84,
-          92,
-          84,
-          82
+          18,
+          34,
+          29,
+          17,
+          17
         ]
       },
       {
         "id": "Q7",
         "nReturned": 2747,
-        "totalDocsExamined": 30050,
+        "totalDocsExamined": 200000,
         "plan_stages": [
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 58,
+        "median_ms": 429,
         "runs_ms": [
-          58,
-          56,
-          60,
-          57,
-          62
+          429,
+          428,
+          524,
+          456,
+          412
         ]
       },
       {
@@ -868,9 +869,9 @@
         ],
         "median_ms": 0,
         "runs_ms": [
-          1,
           0,
-          1,
+          0,
+          0,
           0,
           0
         ]
@@ -878,18 +879,19 @@
       {
         "id": "Q9",
         "nReturned": 4235,
-        "totalDocsExamined": 4235,
+        "totalDocsExamined": 16711,
         "plan_stages": [
+          "SORT",
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 83,
+        "median_ms": 124,
         "runs_ms": [
-          83,
-          75,
-          91,
-          94,
-          81
+          124,
+          125,
+          127,
+          120,
+          120
         ]
       },
       {
@@ -919,7 +921,7 @@
     "num_indexes": 0,
     "index_mb": 0.0,
     "total_docs_examined": 5000000,
-    "sum_median_ms": 2904,
+    "sum_median_ms": 2770,
     "integrity_ok": true,
     "queries": [
       {
@@ -930,13 +932,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 359,
+        "median_ms": 286,
         "runs_ms": [
-          323,
-          462,
-          437,
-          359,
-          239
+          293,
+          286,
+          316,
+          254,
+          262
         ]
       },
       {
@@ -947,13 +949,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 291,
+        "median_ms": 290,
         "runs_ms": [
-          291,
-          282,
-          292,
+          277,
+          349,
           306,
-          263
+          282,
+          290
         ]
       },
       {
@@ -963,13 +965,13 @@
         "plan_stages": [
           "COLLSCAN"
         ],
-        "median_ms": 225,
+        "median_ms": 209,
         "runs_ms": [
-          258,
-          225,
-          219,
-          238,
-          216
+          208,
+          217,
+          218,
+          209,
+          195
         ]
       },
       {
@@ -980,13 +982,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 352,
+        "median_ms": 341,
         "runs_ms": [
-          505,
-          352,
-          328,
-          357,
-          346
+          341,
+          298,
+          304,
+          420,
+          369
         ]
       },
       {
@@ -997,13 +999,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 572,
+        "median_ms": 503,
         "runs_ms": [
-          611,
-          554,
-          572,
-          532,
-          588
+          486,
+          503,
+          507,
+          506,
+          495
         ]
       },
       {
@@ -1014,13 +1016,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 209,
+        "median_ms": 233,
         "runs_ms": [
           233,
-          209,
-          215,
-          206,
-          209
+          231,
+          226,
+          267,
+          253
         ]
       },
       {
@@ -1031,13 +1033,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 217,
+        "median_ms": 216,
         "runs_ms": [
-          256,
-          217,
-          202,
-          201,
-          217
+          204,
+          220,
+          207,
+          216,
+          229
         ]
       },
       {
@@ -1047,13 +1049,13 @@
         "plan_stages": [
           "COLLSCAN"
         ],
-        "median_ms": 239,
+        "median_ms": 261,
         "runs_ms": [
-          221,
-          231,
-          256,
-          239,
-          265
+          265,
+          238,
+          281,
+          261,
+          253
         ]
       },
       {
@@ -1064,13 +1066,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 234,
+        "median_ms": 223,
         "runs_ms": [
-          234,
-          225,
-          224,
-          268,
-          248
+          215,
+          211,
+          223,
+          236,
+          254
         ]
       },
       {
@@ -1081,13 +1083,13 @@
           "SORT",
           "COLLSCAN"
         ],
-        "median_ms": 206,
+        "median_ms": 208,
         "runs_ms": [
-          239,
-          206,
-          219,
-          192,
-          186
+          217,
+          249,
+          208,
+          189,
+          192
         ]
       }
     ]
@@ -1099,7 +1101,7 @@
     "num_indexes": 10,
     "index_mb": 110.35,
     "total_docs_examined": 978715,
-    "sum_median_ms": 2092,
+    "sum_median_ms": 2135,
     "integrity_ok": true,
     "queries": [
       {
@@ -1110,13 +1112,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 91,
+        "median_ms": 96,
         "runs_ms": [
-          106,
-          91,
-          92,
-          78,
-          74
+          111,
+          105,
+          96,
+          77,
+          93
         ]
       },
       {
@@ -1127,13 +1129,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 232,
+        "median_ms": 228,
         "runs_ms": [
-          279,
-          236,
-          232,
-          222,
-          229
+          283,
+          226,
+          233,
+          224,
+          228
         ]
       },
       {
@@ -1144,13 +1146,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 46,
+        "median_ms": 48,
         "runs_ms": [
           51,
-          45,
-          42,
+          48,
+          47,
           46,
-          51
+          68
         ]
       },
       {
@@ -1161,13 +1163,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 257,
+        "median_ms": 251,
         "runs_ms": [
-          311,
-          263,
-          247,
-          248,
-          257
+          255,
+          251,
+          255,
+          249,
+          249
         ]
       },
       {
@@ -1178,13 +1180,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 330,
+        "median_ms": 320,
         "runs_ms": [
-          428,
-          330,
-          309,
-          316,
-          397
+          340,
+          328,
+          318,
+          320,
+          311
         ]
       },
       {
@@ -1195,13 +1197,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 1068,
+        "median_ms": 1121,
         "runs_ms": [
-          1048,
+          1086,
           1180,
-          1110,
-          1068,
-          1059
+          1086,
+          1269,
+          1121
         ]
       },
       {
@@ -1214,11 +1216,11 @@
         ],
         "median_ms": 14,
         "runs_ms": [
-          14,
           12,
+          14,
           13,
-          15,
-          14
+          14,
+          15
         ]
       },
       {
@@ -1231,11 +1233,11 @@
         ],
         "median_ms": 1,
         "runs_ms": [
-          1,
-          1,
           2,
           1,
-          2
+          1,
+          1,
+          1
         ]
       },
       {
@@ -1246,13 +1248,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 53,
+        "median_ms": 56,
         "runs_ms": [
-          53,
-          53,
-          58,
-          52,
-          54
+          55,
+          56,
+          54,
+          56,
+          59
         ]
       },
       {
@@ -1280,9 +1282,9 @@
     "documents": 500000,
     "config": "B2_timed",
     "num_indexes": 10,
-    "index_mb": 122.05,
+    "index_mb": 122.04,
     "total_docs_examined": 581421,
-    "sum_median_ms": 1279,
+    "sum_median_ms": 1353,
     "integrity_ok": true,
     "queries": [
       {
@@ -1293,13 +1295,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 270,
+        "median_ms": 323,
         "runs_ms": [
-          310,
-          270,
-          296,
-          270,
-          265
+          276,
+          323,
+          452,
+          396,
+          303
         ]
       },
       {
@@ -1310,13 +1312,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 230,
+        "median_ms": 235,
         "runs_ms": [
-          219,
-          230,
-          236,
-          230,
-          243
+          231,
+          268,
+          228,
+          235,
+          241
         ]
       },
       {
@@ -1327,12 +1329,12 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 47,
+        "median_ms": 48,
         "runs_ms": [
+          51,
+          48,
           49,
-          47,
-          47,
-          62,
+          48,
           47
         ]
       },
@@ -1347,10 +1349,10 @@
         "median_ms": 254,
         "runs_ms": [
           254,
-          343,
-          272,
-          240,
-          242
+          286,
+          245,
+          253,
+          276
         ]
       },
       {
@@ -1361,13 +1363,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 322,
+        "median_ms": 336,
         "runs_ms": [
-          314,
-          318,
-          322,
-          360,
-          342
+          389,
+          327,
+          316,
+          340,
+          336
         ]
       },
       {
@@ -1379,13 +1381,13 @@
           "SORT",
           "IXSCAN"
         ],
-        "median_ms": 82,
+        "median_ms": 83,
         "runs_ms": [
+          91,
+          83,
           80,
-          78,
-          82,
-          86,
-          137
+          98,
+          83
         ]
       },
       {
@@ -1396,13 +1398,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 16,
+        "median_ms": 18,
         "runs_ms": [
-          14,
+          13,
           18,
-          14,
-          16,
-          17
+          19,
+          26,
+          13
         ]
       },
       {
@@ -1413,13 +1415,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 2,
+        "median_ms": 1,
         "runs_ms": [
-          2,
-          2,
-          2,
-          4,
-          2
+          1,
+          1,
+          1,
+          1,
+          1
         ]
       },
       {
@@ -1430,13 +1432,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 56,
+        "median_ms": 55,
         "runs_ms": [
           55,
+          55,
           57,
-          56,
-          56,
-          57
+          55,
+          55
         ]
       },
       {
@@ -1466,7 +1468,7 @@
     "num_indexes": 6,
     "index_mb": 113.04,
     "total_docs_examined": 1961453,
-    "sum_median_ms": 5370,
+    "sum_median_ms": 5701,
     "integrity_ok": true,
     "queries": [
       {
@@ -1477,13 +1479,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 241,
+        "median_ms": 256,
         "runs_ms": [
-          249,
-          275,
-          240,
-          230,
-          241
+          257,
+          244,
+          244,
+          256,
+          272
         ]
       },
       {
@@ -1494,13 +1496,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 234,
+        "median_ms": 282,
         "runs_ms": [
-          217,
-          276,
-          287,
-          234,
-          222
+          302,
+          282,
+          273,
+          291,
+          276
         ]
       },
       {
@@ -1511,13 +1513,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 260,
+        "median_ms": 292,
         "runs_ms": [
-          260,
-          237,
-          273,
-          246,
-          279
+          370,
+          333,
+          292,
+          236,
+          255
         ]
       },
       {
@@ -1528,13 +1530,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 256,
+        "median_ms": 284,
         "runs_ms": [
-          264,
-          246,
-          262,
-          256,
-          255
+          317,
+          284,
+          288,
+          279,
+          269
         ]
       },
       {
@@ -1545,13 +1547,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 326,
+        "median_ms": 314,
         "runs_ms": [
-          373,
-          340,
-          301,
+          368,
+          329,
+          303,
           314,
-          326
+          313
         ]
       },
       {
@@ -1562,13 +1564,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 1428,
+        "median_ms": 1415,
         "runs_ms": [
-          1515,
-          1332,
-          1428,
-          1343,
-          1471
+          1414,
+          1506,
+          1377,
+          1415,
+          1432
         ]
       },
       {
@@ -1579,13 +1581,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 1189,
+        "median_ms": 1179,
         "runs_ms": [
-          1181,
-          1324,
-          1189,
-          1164,
-          1281
+          1147,
+          1179,
+          1145,
+          1306,
+          1214
         ]
       },
       {
@@ -1599,10 +1601,10 @@
         "median_ms": 10,
         "runs_ms": [
           10,
-          10,
           11,
           10,
-          11
+          10,
+          10
         ]
       },
       {
@@ -1613,13 +1615,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 1426,
+        "median_ms": 1669,
         "runs_ms": [
-          1426,
-          1426,
-          1608,
-          1331,
-          1411
+          1770,
+          1669,
+          1548,
+          1682,
+          1576
         ]
       },
       {
@@ -1647,9 +1649,9 @@
     "documents": 500000,
     "config": "L1_timed",
     "num_indexes": 6,
-    "index_mb": 99.05,
-    "total_docs_examined": 1431530,
-    "sum_median_ms": 1831,
+    "index_mb": 103.94,
+    "total_docs_examined": 1017157,
+    "sum_median_ms": 2958,
     "integrity_ok": true,
     "queries": [
       {
@@ -1660,13 +1662,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 288,
+        "median_ms": 241,
         "runs_ms": [
-          295,
-          288,
-          262,
-          274,
-          295
+          241,
+          239,
+          252,
+          239,
+          264
         ]
       },
       {
@@ -1677,13 +1679,13 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 251,
+        "median_ms": 246,
         "runs_ms": [
+          246,
+          247,
           238,
-          251,
-          262,
           245,
-          251
+          252
         ]
       },
       {
@@ -1694,30 +1696,30 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 47,
+        "median_ms": 247,
         "runs_ms": [
-          46,
-          48,
-          45,
-          47,
-          55
+          246,
+          256,
+          244,
+          247,
+          353
         ]
       },
       {
         "id": "Q4",
         "nReturned": 115572,
-        "totalDocsExamined": 500000,
+        "totalDocsExamined": 115572,
         "plan_stages": [
-          "SORT",
-          "COLLSCAN"
+          "FETCH",
+          "IXSCAN"
         ],
-        "median_ms": 330,
+        "median_ms": 286,
         "runs_ms": [
-          330,
-          335,
-          315,
-          341,
-          303
+          273,
+          360,
+          307,
+          286,
+          280
         ]
       },
       {
@@ -1728,47 +1730,48 @@
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 323,
+        "median_ms": 311,
         "runs_ms": [
-          326,
-          323,
-          314,
+          317,
+          320,
+          311,
           310,
-          331
+          307
         ]
       },
       {
         "id": "Q6",
         "nReturned": 14067,
-        "totalDocsExamined": 500000,
+        "totalDocsExamined": 14067,
         "plan_stages": [
+          "FETCH",
           "SORT",
-          "COLLSCAN"
+          "IXSCAN"
         ],
-        "median_ms": 229,
+        "median_ms": 64,
         "runs_ms": [
-          218,
-          236,
-          317,
-          229,
-          220
+          64,
+          59,
+          64,
+          64,
+          80
         ]
       },
       {
         "id": "Q7",
         "nReturned": 6816,
-        "totalDocsExamined": 75203,
+        "totalDocsExamined": 500000,
         "plan_stages": [
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 164,
+        "median_ms": 1232,
         "runs_ms": [
-          164,
-          164,
-          158,
-          170,
-          164
+          1209,
+          1190,
+          1367,
+          1407,
+          1232
         ]
       },
       {
@@ -1783,7 +1786,7 @@
         "runs_ms": [
           1,
           1,
-          2,
+          1,
           1,
           1
         ]
@@ -1791,18 +1794,19 @@
       {
         "id": "Q9",
         "nReturned": 10446,
-        "totalDocsExamined": 10446,
+        "totalDocsExamined": 41637,
         "plan_stages": [
+          "SORT",
           "FETCH",
           "IXSCAN"
         ],
-        "median_ms": 198,
+        "median_ms": 330,
         "runs_ms": [
-          198,
-          222,
-          186,
-          239,
-          193
+          344,
+          330,
+          298,
+          327,
+          350
         ]
       },
       {

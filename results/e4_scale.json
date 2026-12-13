@@ -5,8 +5,8 @@
     "config": "B0_no_index",
     "index_mb": 0.0,
     "total_docs_examined": 500000,
-    "sum_mean_ms": 666.12,
-    "sum_p95_ms": 890.84,
+    "sum_mean_ms": 391.8,
+    "sum_p95_ms": 453.14,
     "integrity_ok": true,
     "queries": [
       {
@@ -19,9 +19,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 41.6,
-        "std_ms": 2.922,
-        "p95_ms": 45.718
+        "mean_ms": 30.309,
+        "std_ms": 2.256,
+        "p95_ms": 34.399
       },
       {
         "id": "Q2",
@@ -33,9 +33,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 91.181,
-        "std_ms": 6.588,
-        "p95_ms": 111.195
+        "mean_ms": 65.333,
+        "std_ms": 2.589,
+        "p95_ms": 68.154
       },
       {
         "id": "Q3",
@@ -46,9 +46,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 29.664,
-        "std_ms": 2.54,
-        "p95_ms": 35.431
+        "mean_ms": 23.897,
+        "std_ms": 2.083,
+        "p95_ms": 29.9
       },
       {
         "id": "Q4",
@@ -60,9 +60,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 120.279,
-        "std_ms": 16.258,
-        "p95_ms": 156.655
+        "mean_ms": 67.606,
+        "std_ms": 5.723,
+        "p95_ms": 79.955
       },
       {
         "id": "Q5",
@@ -74,9 +74,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 209.003,
-        "std_ms": 22.591,
-        "p95_ms": 255.67
+        "mean_ms": 110.632,
+        "std_ms": 9.079,
+        "p95_ms": 129.403
       },
       {
         "id": "Q6",
@@ -88,9 +88,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 41.787,
-        "std_ms": 10.076,
-        "p95_ms": 69.858
+        "mean_ms": 21.758,
+        "std_ms": 1.145,
+        "p95_ms": 25.165
       },
       {
         "id": "Q7",
@@ -102,9 +102,9 @@
         "nReturned": 703,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 31.918,
-        "std_ms": 4.119,
-        "p95_ms": 48.365
+        "mean_ms": 17.754,
+        "std_ms": 0.357,
+        "p95_ms": 18.588
       },
       {
         "id": "Q8",
@@ -115,9 +115,9 @@
         "nReturned": 47,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 34.154,
-        "std_ms": 4.033,
-        "p95_ms": 40.779
+        "mean_ms": 17.963,
+        "std_ms": 0.874,
+        "p95_ms": 19.501
       },
       {
         "id": "Q9",
@@ -129,9 +129,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 37.405,
-        "std_ms": 5.16,
-        "p95_ms": 51.877
+        "mean_ms": 20.408,
+        "std_ms": 1.313,
+        "p95_ms": 24.225
       },
       {
         "id": "Q10",
@@ -143,9 +143,9 @@
         "nReturned": 10,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 0,
-        "mean_ms": 29.13,
-        "std_ms": 14.593,
-        "p95_ms": 75.292
+        "mean_ms": 16.144,
+        "std_ms": 2.189,
+        "p95_ms": 23.847
       }
     ]
   },
@@ -155,8 +155,8 @@
     "config": "B1_single_field",
     "index_mb": 3.6,
     "total_docs_examined": 264168,
-    "sum_mean_ms": 714.14,
-    "sum_p95_ms": 1003.59,
+    "sum_mean_ms": 603.83,
+    "sum_p95_ms": 746.07,
     "integrity_ok": true,
     "queries": [
       {
@@ -171,9 +171,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 95.806,
-        "std_ms": 7.476,
-        "p95_ms": 121.033
+        "mean_ms": 84.625,
+        "std_ms": 5.053,
+        "p95_ms": 100.875
       },
       {
         "id": "Q2",
@@ -187,9 +187,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 145.487,
-        "std_ms": 36.154,
-        "p95_ms": 286.607
+        "mean_ms": 113.174,
+        "std_ms": 13.964,
+        "p95_ms": 141.674
       },
       {
         "id": "Q3",
@@ -203,9 +203,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 7526,
         "totalKeysExamined": 7526,
-        "mean_ms": 20.241,
-        "std_ms": 3.049,
-        "p95_ms": 27.505
+        "mean_ms": 15.542,
+        "std_ms": 2.291,
+        "p95_ms": 20.313
       },
       {
         "id": "Q4",
@@ -219,9 +219,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 142.496,
-        "std_ms": 18.935,
-        "p95_ms": 176.828
+        "mean_ms": 109.14,
+        "std_ms": 8.794,
+        "p95_ms": 122.993
       },
       {
         "id": "Q5",
@@ -235,9 +235,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 193.723,
-        "std_ms": 13.896,
-        "p95_ms": 233.817
+        "mean_ms": 179.872,
+        "std_ms": 11.002,
+        "p95_ms": 198.596
       },
       {
         "id": "Q6",
@@ -252,9 +252,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 1390,
         "totalKeysExamined": 1390,
-        "mean_ms": 10.728,
-        "std_ms": 4.454,
-        "p95_ms": 18.945
+        "mean_ms": 8.112,
+        "std_ms": 1.703,
+        "p95_ms": 14.379
       },
       {
         "id": "Q7",
@@ -269,9 +269,9 @@
         "nReturned": 703,
         "totalDocsExamined": 4534,
         "totalKeysExamined": 4534,
-        "mean_ms": 16.239,
-        "std_ms": 9.231,
-        "p95_ms": 30.53
+        "mean_ms": 8.415,
+        "std_ms": 1.523,
+        "p95_ms": 13.819
       },
       {
         "id": "Q8",
@@ -285,9 +285,9 @@
         "nReturned": 47,
         "totalDocsExamined": 586,
         "totalKeysExamined": 586,
-        "mean_ms": 2.013,
-        "std_ms": 0.45,
-        "p95_ms": 2.768
+        "mean_ms": 1.464,
+        "std_ms": 0.106,
+        "p95_ms": 1.68
       },
       {
         "id": "Q9",
@@ -301,9 +301,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 86.7,
-        "std_ms": 8.295,
-        "p95_ms": 104.642
+        "mean_ms": 82.835,
+        "std_ms": 14.59,
+        "p95_ms": 130.951
       },
       {
         "id": "Q10",
@@ -318,9 +318,9 @@
         "nReturned": 10,
         "totalDocsExamined": 132,
         "totalKeysExamined": 132,
-        "mean_ms": 0.709,
-        "std_ms": 0.108,
-        "p95_ms": 0.919
+        "mean_ms": 0.649,
+        "std_ms": 0.075,
+        "p95_ms": 0.79
       }
     ]
   },
@@ -330,8 +330,8 @@
     "config": "B2_rule_esr",
     "index_mb": 11.44,
     "total_docs_examined": 97940,
-    "sum_mean_ms": 421.9,
-    "sum_p95_ms": 583.6,
+    "sum_mean_ms": 363.11,
+    "sum_p95_ms": 491.51,
     "integrity_ok": true,
     "queries": [
       {
@@ -346,9 +346,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 3706,
         "totalKeysExamined": 3811,
-        "mean_ms": 22.743,
-        "std_ms": 3.438,
-        "p95_ms": 27.49
+        "mean_ms": 18.891,
+        "std_ms": 3.658,
+        "p95_ms": 27.569
       },
       {
         "id": "Q2",
@@ -362,9 +362,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 12542,
         "totalKeysExamined": 12542,
-        "mean_ms": 84.342,
-        "std_ms": 22.466,
-        "p95_ms": 160.485
+        "mean_ms": 68.965,
+        "std_ms": 10.592,
+        "p95_ms": 90.169
       },
       {
         "id": "Q3",
@@ -378,9 +378,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 2584,
         "totalKeysExamined": 2584,
-        "mean_ms": 14.201,
-        "std_ms": 2.144,
-        "p95_ms": 19.229
+        "mean_ms": 12.626,
+        "std_ms": 2.159,
+        "p95_ms": 18.559
       },
       {
         "id": "Q4",
@@ -394,9 +394,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 11434,
         "totalKeysExamined": 12408,
-        "mean_ms": 79.48,
-        "std_ms": 9.019,
-        "p95_ms": 103.464
+        "mean_ms": 61.455,
+        "std_ms": 5.882,
+        "p95_ms": 70.421
       },
       {
         "id": "Q5",
@@ -410,9 +410,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 15861,
         "totalKeysExamined": 15861,
-        "mean_ms": 117.203,
-        "std_ms": 11.405,
-        "p95_ms": 134.615
+        "mean_ms": 107.381,
+        "std_ms": 18.205,
+        "p95_ms": 166.101
       },
       {
         "id": "Q6",
@@ -426,9 +426,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 50000,
         "totalKeysExamined": 50000,
-        "mean_ms": 87.021,
-        "std_ms": 6.702,
-        "p95_ms": 108.646
+        "mean_ms": 78.636,
+        "std_ms": 3.131,
+        "p95_ms": 87.071
       },
       {
         "id": "Q7",
@@ -442,9 +442,9 @@
         "nReturned": 703,
         "totalDocsExamined": 703,
         "totalKeysExamined": 703,
-        "mean_ms": 4.539,
-        "std_ms": 1.569,
-        "p95_ms": 10.568
+        "mean_ms": 4.168,
+        "std_ms": 1.73,
+        "p95_ms": 11.247
       },
       {
         "id": "Q8",
@@ -458,9 +458,9 @@
         "nReturned": 47,
         "totalDocsExamined": 47,
         "totalKeysExamined": 47,
-        "mean_ms": 0.761,
-        "std_ms": 0.251,
-        "p95_ms": 1.693
+        "mean_ms": 0.578,
+        "std_ms": 0.041,
+        "p95_ms": 0.647
       },
       {
         "id": "Q9",
@@ -474,9 +474,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 1053,
         "totalKeysExamined": 3126,
-        "mean_ms": 11.117,
-        "std_ms": 2.484,
-        "p95_ms": 16.817
+        "mean_ms": 9.56,
+        "std_ms": 2.294,
+        "p95_ms": 18.577
       },
       {
         "id": "Q10",
@@ -491,9 +491,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.496,
-        "std_ms": 0.046,
-        "p95_ms": 0.598
+        "mean_ms": 0.851,
+        "std_ms": 0.085,
+        "p95_ms": 1.153
       }
     ]
   },
@@ -503,8 +503,8 @@
     "config": "B2_validated",
     "index_mb": 12.61,
     "total_docs_examined": 58166,
-    "sum_mean_ms": 369.47,
-    "sum_p95_ms": 547.67,
+    "sum_mean_ms": 350.06,
+    "sum_p95_ms": 585.08,
     "integrity_ok": true,
     "queries": [
       {
@@ -519,9 +519,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 12542,
         "totalKeysExamined": 12542,
-        "mean_ms": 36.57,
-        "std_ms": 3.127,
-        "p95_ms": 43.178
+        "mean_ms": 36.029,
+        "std_ms": 4.981,
+        "p95_ms": 43.913
       },
       {
         "id": "Q2",
@@ -535,9 +535,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 12542,
         "totalKeysExamined": 12542,
-        "mean_ms": 93.242,
-        "std_ms": 26.185,
-        "p95_ms": 190.875
+        "mean_ms": 88.241,
+        "std_ms": 11.853,
+        "p95_ms": 111.855
       },
       {
         "id": "Q3",
@@ -551,9 +551,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 2584,
         "totalKeysExamined": 2584,
-        "mean_ms": 17.847,
-        "std_ms": 7.892,
-        "p95_ms": 45.319
+        "mean_ms": 15.013,
+        "std_ms": 2.573,
+        "p95_ms": 21.589
       },
       {
         "id": "Q4",
@@ -567,9 +567,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 11434,
         "totalKeysExamined": 12408,
-        "mean_ms": 75.181,
-        "std_ms": 7.7,
-        "p95_ms": 86.68
+        "mean_ms": 84.816,
+        "std_ms": 40.787,
+        "p95_ms": 239.017
       },
       {
         "id": "Q5",
@@ -583,9 +583,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 15861,
         "totalKeysExamined": 15861,
-        "mean_ms": 119.557,
-        "std_ms": 9.43,
-        "p95_ms": 136.071
+        "mean_ms": 95.651,
+        "std_ms": 10.767,
+        "p95_ms": 113.832
       },
       {
         "id": "Q6",
@@ -600,9 +600,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 1390,
         "totalKeysExamined": 1390,
-        "mean_ms": 11.363,
-        "std_ms": 1.327,
-        "p95_ms": 16.106
+        "mean_ms": 12.628,
+        "std_ms": 1.773,
+        "p95_ms": 19.332
       },
       {
         "id": "Q7",
@@ -616,9 +616,9 @@
         "nReturned": 703,
         "totalDocsExamined": 703,
         "totalKeysExamined": 703,
-        "mean_ms": 4.516,
-        "std_ms": 1.937,
-        "p95_ms": 12.284
+        "mean_ms": 4.992,
+        "std_ms": 2.065,
+        "p95_ms": 12.498
       },
       {
         "id": "Q8",
@@ -632,9 +632,9 @@
         "nReturned": 47,
         "totalDocsExamined": 47,
         "totalKeysExamined": 47,
-        "mean_ms": 0.725,
-        "std_ms": 0.164,
-        "p95_ms": 1.103
+        "mean_ms": 0.707,
+        "std_ms": 0.185,
+        "p95_ms": 1.098
       },
       {
         "id": "Q9",
@@ -648,9 +648,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 1053,
         "totalKeysExamined": 3126,
-        "mean_ms": 9.931,
-        "std_ms": 1.869,
-        "p95_ms": 15.317
+        "mean_ms": 11.31,
+        "std_ms": 2.896,
+        "p95_ms": 20.406
       },
       {
         "id": "Q10",
@@ -665,9 +665,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.537,
-        "std_ms": 0.089,
-        "p95_ms": 0.734
+        "mean_ms": 0.669,
+        "std_ms": 0.275,
+        "p95_ms": 1.543
       }
     ]
   },
@@ -677,8 +677,8 @@
     "config": "L1_llm",
     "index_mb": 11.55,
     "total_docs_examined": 49330,
-    "sum_mean_ms": 392.84,
-    "sum_p95_ms": 523.81,
+    "sum_mean_ms": 357.13,
+    "sum_p95_ms": 492.92,
     "integrity_ok": true,
     "queries": [
       {
@@ -693,9 +693,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 3706,
         "totalKeysExamined": 12542,
-        "mean_ms": 41.415,
-        "std_ms": 9.151,
-        "p95_ms": 67.246
+        "mean_ms": 35.735,
+        "std_ms": 3.485,
+        "p95_ms": 46.402
       },
       {
         "id": "Q2",
@@ -709,9 +709,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 12542,
         "totalKeysExamined": 12542,
-        "mean_ms": 86.934,
-        "std_ms": 11.979,
-        "p95_ms": 123.479
+        "mean_ms": 94.364,
+        "std_ms": 9.828,
+        "p95_ms": 125.655
       },
       {
         "id": "Q3",
@@ -725,9 +725,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 2584,
         "totalKeysExamined": 16724,
-        "mean_ms": 33.979,
-        "std_ms": 4.733,
-        "p95_ms": 51.18
+        "mean_ms": 33.173,
+        "std_ms": 3.721,
+        "p95_ms": 39.935
       },
       {
         "id": "Q4",
@@ -741,9 +741,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 11434,
         "totalKeysExamined": 12408,
-        "mean_ms": 75.46,
-        "std_ms": 8.705,
-        "p95_ms": 91.3
+        "mean_ms": 66.816,
+        "std_ms": 16.294,
+        "p95_ms": 123.004
       },
       {
         "id": "Q5",
@@ -757,9 +757,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 15861,
         "totalKeysExamined": 15861,
-        "mean_ms": 115.224,
-        "std_ms": 10.268,
-        "p95_ms": 133.075
+        "mean_ms": 94.0,
+        "std_ms": 8.655,
+        "p95_ms": 110.095
       },
       {
         "id": "Q6",
@@ -774,9 +774,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 1390,
         "totalKeysExamined": 1390,
-        "mean_ms": 10.951,
-        "std_ms": 1.819,
-        "p95_ms": 17.962
+        "mean_ms": 9.543,
+        "std_ms": 1.72,
+        "p95_ms": 13.103
       },
       {
         "id": "Q7",
@@ -791,9 +791,9 @@
         "nReturned": 703,
         "totalDocsExamined": 703,
         "totalKeysExamined": 4526,
-        "mean_ms": 12.038,
-        "std_ms": 1.125,
-        "p95_ms": 16.136
+        "mean_ms": 9.906,
+        "std_ms": 1.664,
+        "p95_ms": 15.167
       },
       {
         "id": "Q8",
@@ -807,9 +807,9 @@
         "nReturned": 47,
         "totalDocsExamined": 47,
         "totalKeysExamined": 687,
-        "mean_ms": 1.346,
-        "std_ms": 0.094,
-        "p95_ms": 1.717
+        "mean_ms": 1.362,
+        "std_ms": 0.434,
+        "p95_ms": 2.896
       },
       {
         "id": "Q9",
@@ -824,9 +824,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 1053,
         "totalKeysExamined": 4151,
-        "mean_ms": 14.792,
-        "std_ms": 1.644,
-        "p95_ms": 20.255
+        "mean_ms": 11.842,
+        "std_ms": 1.629,
+        "p95_ms": 16.23
       },
       {
         "id": "Q10",
@@ -841,9 +841,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.702,
-        "std_ms": 0.312,
-        "p95_ms": 1.457
+        "mean_ms": 0.389,
+        "std_ms": 0.028,
+        "p95_ms": 0.428
       }
     ]
   },
@@ -853,8 +853,8 @@
     "config": "L4_llm_validated",
     "index_mb": 11.62,
     "total_docs_examined": 49452,
-    "sum_mean_ms": 387.03,
-    "sum_p95_ms": 514.54,
+    "sum_mean_ms": 326.82,
+    "sum_p95_ms": 426.35,
     "integrity_ok": true,
     "queries": [
       {
@@ -869,9 +869,9 @@
         "nReturned": 3706,
         "totalDocsExamined": 3706,
         "totalKeysExamined": 12542,
-        "mean_ms": 38.283,
-        "std_ms": 3.006,
-        "p95_ms": 43.113
+        "mean_ms": 31.857,
+        "std_ms": 2.992,
+        "p95_ms": 39.871
       },
       {
         "id": "Q2",
@@ -885,9 +885,9 @@
         "nReturned": 12542,
         "totalDocsExamined": 12542,
         "totalKeysExamined": 12542,
-        "mean_ms": 80.375,
-        "std_ms": 6.679,
-        "p95_ms": 97.428
+        "mean_ms": 69.143,
+        "std_ms": 12.707,
+        "p95_ms": 115.042
       },
       {
         "id": "Q3",
@@ -901,9 +901,9 @@
         "nReturned": 2584,
         "totalDocsExamined": 2584,
         "totalKeysExamined": 2584,
-        "mean_ms": 16.503,
-        "std_ms": 3.466,
-        "p95_ms": 25.175
+        "mean_ms": 12.241,
+        "std_ms": 2.241,
+        "p95_ms": 17.485
       },
       {
         "id": "Q4",
@@ -917,9 +917,9 @@
         "nReturned": 11434,
         "totalDocsExamined": 11434,
         "totalKeysExamined": 12408,
-        "mean_ms": 81.597,
-        "std_ms": 14.291,
-        "p95_ms": 122.536
+        "mean_ms": 61.941,
+        "std_ms": 7.076,
+        "p95_ms": 74.25
       },
       {
         "id": "Q5",
@@ -933,9 +933,9 @@
         "nReturned": 15861,
         "totalDocsExamined": 15861,
         "totalKeysExamined": 15861,
-        "mean_ms": 116.923,
-        "std_ms": 14.606,
-        "p95_ms": 140.909
+        "mean_ms": 109.988,
+        "std_ms": 11.994,
+        "p95_ms": 127.094
       },
       {
         "id": "Q6",
@@ -950,9 +950,9 @@
         "nReturned": 1390,
         "totalDocsExamined": 1390,
         "totalKeysExamined": 1390,
-        "mean_ms": 14.605,
-        "std_ms": 2.74,
-        "p95_ms": 17.325
+        "mean_ms": 11.553,
+        "std_ms": 1.622,
+        "p95_ms": 15.217
       },
       {
         "id": "Q7",
@@ -966,9 +966,9 @@
         "nReturned": 703,
         "totalDocsExamined": 703,
         "totalKeysExamined": 7527,
-        "mean_ms": 16.927,
-        "std_ms": 2.557,
-        "p95_ms": 25.036
+        "mean_ms": 14.708,
+        "std_ms": 1.341,
+        "p95_ms": 17.697
       },
       {
         "id": "Q8",
@@ -982,9 +982,9 @@
         "nReturned": 47,
         "totalDocsExamined": 47,
         "totalKeysExamined": 687,
-        "mean_ms": 5.865,
-        "std_ms": 5.771,
-        "p95_ms": 21.27
+        "mean_ms": 1.296,
+        "std_ms": 0.138,
+        "p95_ms": 1.767
       },
       {
         "id": "Q9",
@@ -999,9 +999,9 @@
         "nReturned": 1053,
         "totalDocsExamined": 1053,
         "totalKeysExamined": 4151,
-        "mean_ms": 15.312,
-        "std_ms": 2.077,
-        "p95_ms": 20.538
+        "mean_ms": 13.391,
+        "std_ms": 1.67,
+        "p95_ms": 17.003
       },
       {
         "id": "Q10",
@@ -1016,9 +1016,9 @@
         "nReturned": 10,
         "totalDocsExamined": 132,
         "totalKeysExamined": 173,
-        "mean_ms": 0.638,
-        "std_ms": 0.158,
-        "p95_ms": 1.213
+        "mean_ms": 0.7,
+        "std_ms": 0.083,
+        "p95_ms": 0.923
       }
     ]
   },
@@ -1028,8 +1028,8 @@
     "config": "B0_no_index",
     "index_mb": 0.0,
     "total_docs_examined": 2000000,
-    "sum_mean_ms": 2837.17,
-    "sum_p95_ms": 3924.94,
+    "sum_mean_ms": 2494.84,
+    "sum_p95_ms": 3133.02,
     "integrity_ok": true,
     "queries": [
       {
@@ -1042,9 +1042,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 180.853,
-        "std_ms": 20.198,
-        "p95_ms": 232.165
+        "mean_ms": 168.142,
+        "std_ms": 27.172,
+        "p95_ms": 232.671
       },
       {
         "id": "Q2",
@@ -1056,9 +1056,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 518.963,
-        "std_ms": 57.013,
-        "p95_ms": 653.656
+        "mean_ms": 496.198,
+        "std_ms": 86.014,
+        "p95_ms": 762.186
       },
       {
         "id": "Q3",
@@ -1069,9 +1069,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 145.264,
-        "std_ms": 35.162,
-        "p95_ms": 238.8
+        "mean_ms": 105.438,
+        "std_ms": 5.051,
+        "p95_ms": 118.068
       },
       {
         "id": "Q4",
@@ -1083,9 +1083,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 606.1,
-        "std_ms": 162.921,
-        "p95_ms": 945.33
+        "mean_ms": 488.413,
+        "std_ms": 44.936,
+        "p95_ms": 637.023
       },
       {
         "id": "Q5",
@@ -1097,9 +1097,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 885.506,
-        "std_ms": 101.333,
-        "p95_ms": 1191.455
+        "mean_ms": 805.314,
+        "std_ms": 72.153,
+        "p95_ms": 904.624
       },
       {
         "id": "Q6",
@@ -1111,9 +1111,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 124.477,
-        "std_ms": 25.935,
-        "p95_ms": 204.777
+        "mean_ms": 101.431,
+        "std_ms": 5.33,
+        "p95_ms": 114.869
       },
       {
         "id": "Q7",
@@ -1125,9 +1125,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 98.421,
-        "std_ms": 10.224,
-        "p95_ms": 116.321
+        "mean_ms": 82.26,
+        "std_ms": 4.207,
+        "p95_ms": 93.446
       },
       {
         "id": "Q8",
@@ -1138,9 +1138,9 @@
         "nReturned": 186,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 94.937,
-        "std_ms": 3.773,
-        "p95_ms": 105.68
+        "mean_ms": 82.109,
+        "std_ms": 2.912,
+        "p95_ms": 87.319
       },
       {
         "id": "Q9",
@@ -1152,9 +1152,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 106.573,
-        "std_ms": 11.954,
-        "p95_ms": 148.418
+        "mean_ms": 95.838,
+        "std_ms": 7.915,
+        "p95_ms": 108.904
       },
       {
         "id": "Q10",
@@ -1166,9 +1166,9 @@
         "nReturned": 10,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 0,
-        "mean_ms": 76.078,
-        "std_ms": 3.56,
-        "p95_ms": 88.34
+        "mean_ms": 69.7,
+        "std_ms": 2.366,
+        "p95_ms": 73.908
       }
     ]
   },
@@ -1178,8 +1178,8 @@
     "config": "B1_single_field",
     "index_mb": 13.72,
     "total_docs_examined": 1432494,
-    "sum_mean_ms": 4395.02,
-    "sum_p95_ms": 5106.67,
+    "sum_mean_ms": 4613.11,
+    "sum_p95_ms": 5290.35,
     "integrity_ok": true,
     "queries": [
       {
@@ -1194,9 +1194,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 442.839,
-        "std_ms": 13.777,
-        "p95_ms": 464.375
+        "mean_ms": 489.004,
+        "std_ms": 45.211,
+        "p95_ms": 540.282
       },
       {
         "id": "Q2",
@@ -1210,9 +1210,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 793.132,
-        "std_ms": 59.381,
-        "p95_ms": 885.84
+        "mean_ms": 782.651,
+        "std_ms": 59.19,
+        "p95_ms": 859.732
       },
       {
         "id": "Q3",
@@ -1226,9 +1226,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 30050,
         "totalKeysExamined": 30050,
-        "mean_ms": 82.646,
-        "std_ms": 10.938,
-        "p95_ms": 120.119
+        "mean_ms": 78.958,
+        "std_ms": 7.165,
+        "p95_ms": 89.681
       },
       {
         "id": "Q4",
@@ -1242,9 +1242,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 784.104,
-        "std_ms": 60.482,
-        "p95_ms": 864.786
+        "mean_ms": 788.194,
+        "std_ms": 43.102,
+        "p95_ms": 909.361
       },
       {
         "id": "Q5",
@@ -1258,9 +1258,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 1082.663,
-        "std_ms": 77.689,
-        "p95_ms": 1252.089
+        "mean_ms": 1096.634,
+        "std_ms": 56.262,
+        "p95_ms": 1211.01
       },
       {
         "id": "Q6",
@@ -1274,9 +1274,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 427.092,
-        "std_ms": 44.883,
-        "p95_ms": 511.153
+        "mean_ms": 486.333,
+        "std_ms": 77.568,
+        "p95_ms": 734.124
       },
       {
         "id": "Q7",
@@ -1290,9 +1290,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 378.864,
-        "std_ms": 23.496,
-        "p95_ms": 450.73
+        "mean_ms": 432.984,
+        "std_ms": 19.52,
+        "p95_ms": 457.368
       },
       {
         "id": "Q8",
@@ -1306,9 +1306,9 @@
         "nReturned": 186,
         "totalDocsExamined": 2357,
         "totalKeysExamined": 2357,
-        "mean_ms": 6.222,
-        "std_ms": 0.95,
-        "p95_ms": 8.276
+        "mean_ms": 7.531,
+        "std_ms": 1.168,
+        "p95_ms": 9.786
       },
       {
         "id": "Q9",
@@ -1322,9 +1322,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 396.765,
-        "std_ms": 38.789,
-        "p95_ms": 548.131
+        "mean_ms": 450.091,
+        "std_ms": 18.856,
+        "p95_ms": 478.081
       },
       {
         "id": "Q10",
@@ -1339,9 +1339,9 @@
         "nReturned": 10,
         "totalDocsExamined": 87,
         "totalKeysExamined": 87,
-        "mean_ms": 0.688,
-        "std_ms": 0.158,
-        "p95_ms": 1.174
+        "mean_ms": 0.733,
+        "std_ms": 0.094,
+        "p95_ms": 0.928
       }
     ]
   },
@@ -1351,8 +1351,8 @@
     "config": "B2_rule_esr",
     "index_mb": 44.09,
     "total_docs_examined": 392073,
-    "sum_mean_ms": 2401.29,
-    "sum_p95_ms": 2955.62,
+    "sum_mean_ms": 2327.68,
+    "sum_p95_ms": 2643.19,
     "integrity_ok": true,
     "queries": [
       {
@@ -1367,9 +1367,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 14598,
         "totalKeysExamined": 15026,
-        "mean_ms": 100.715,
-        "std_ms": 12.91,
-        "p95_ms": 125.665
+        "mean_ms": 99.113,
+        "std_ms": 10.243,
+        "p95_ms": 129.663
       },
       {
         "id": "Q2",
@@ -1383,9 +1383,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 50179,
         "totalKeysExamined": 50179,
-        "mean_ms": 506.596,
-        "std_ms": 35.516,
-        "p95_ms": 575.389
+        "mean_ms": 551.091,
+        "std_ms": 39.444,
+        "p95_ms": 601.988
       },
       {
         "id": "Q3",
@@ -1399,9 +1399,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 10170,
         "totalKeysExamined": 10170,
-        "mean_ms": 63.829,
-        "std_ms": 6.981,
-        "p95_ms": 80.991
+        "mean_ms": 65.259,
+        "std_ms": 12.165,
+        "p95_ms": 102.419
       },
       {
         "id": "Q4",
@@ -1415,9 +1415,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 46458,
         "totalKeysExamined": 50185,
-        "mean_ms": 497.434,
-        "std_ms": 58.118,
-        "p95_ms": 710.796
+        "mean_ms": 457.774,
+        "std_ms": 42.564,
+        "p95_ms": 507.883
       },
       {
         "id": "Q5",
@@ -1431,9 +1431,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 63490,
         "totalKeysExamined": 63490,
-        "mean_ms": 748.296,
-        "std_ms": 55.682,
-        "p95_ms": 844.839
+        "mean_ms": 686.671,
+        "std_ms": 72.983,
+        "p95_ms": 775.893
       },
       {
         "id": "Q6",
@@ -1447,9 +1447,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 413.858,
-        "std_ms": 21.529,
-        "p95_ms": 446.079
+        "mean_ms": 405.521,
+        "std_ms": 25.57,
+        "p95_ms": 449.872
       },
       {
         "id": "Q7",
@@ -1463,9 +1463,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 2747,
         "totalKeysExamined": 2747,
-        "mean_ms": 20.768,
-        "std_ms": 8.159,
-        "p95_ms": 53.219
+        "mean_ms": 18.707,
+        "std_ms": 2.179,
+        "p95_ms": 21.676
       },
       {
         "id": "Q8",
@@ -1479,9 +1479,9 @@
         "nReturned": 186,
         "totalDocsExamined": 186,
         "totalKeysExamined": 186,
-        "mean_ms": 1.69,
-        "std_ms": 0.201,
-        "p95_ms": 2.363
+        "mean_ms": 2.368,
+        "std_ms": 0.743,
+        "p95_ms": 4.302
       },
       {
         "id": "Q9",
@@ -1495,9 +1495,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 4235,
         "totalKeysExamined": 12487,
-        "mean_ms": 47.734,
-        "std_ms": 18.538,
-        "p95_ms": 115.846
+        "mean_ms": 40.67,
+        "std_ms": 4.081,
+        "p95_ms": 48.888
       },
       {
         "id": "Q10",
@@ -1512,9 +1512,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.368,
-        "std_ms": 0.025,
-        "p95_ms": 0.435
+        "mean_ms": 0.505,
+        "std_ms": 0.079,
+        "p95_ms": 0.609
       }
     ]
   },
@@ -1524,8 +1524,8 @@
     "config": "B2_validated",
     "index_mb": 48.82,
     "total_docs_examined": 427654,
-    "sum_mean_ms": 2412.2,
-    "sum_p95_ms": 2902.94,
+    "sum_mean_ms": 2294.84,
+    "sum_p95_ms": 2648.17,
     "integrity_ok": true,
     "queries": [
       {
@@ -1540,9 +1540,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 50179,
         "totalKeysExamined": 50179,
-        "mean_ms": 174.17,
-        "std_ms": 35.301,
-        "p95_ms": 295.421
+        "mean_ms": 167.741,
+        "std_ms": 11.751,
+        "p95_ms": 192.274
       },
       {
         "id": "Q2",
@@ -1556,9 +1556,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 50179,
         "totalKeysExamined": 50179,
-        "mean_ms": 502.703,
-        "std_ms": 38.349,
-        "p95_ms": 567.836
+        "mean_ms": 454.939,
+        "std_ms": 51.417,
+        "p95_ms": 553.972
       },
       {
         "id": "Q3",
@@ -1572,9 +1572,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 10170,
         "totalKeysExamined": 10170,
-        "mean_ms": 64.385,
-        "std_ms": 9.838,
-        "p95_ms": 81.634
+        "mean_ms": 59.934,
+        "std_ms": 5.852,
+        "p95_ms": 69.61
       },
       {
         "id": "Q4",
@@ -1588,9 +1588,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 46458,
         "totalKeysExamined": 50185,
-        "mean_ms": 467.258,
-        "std_ms": 38.605,
-        "p95_ms": 551.489
+        "mean_ms": 473.964,
+        "std_ms": 28.168,
+        "p95_ms": 547.464
       },
       {
         "id": "Q5",
@@ -1604,9 +1604,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 63490,
         "totalKeysExamined": 63490,
-        "mean_ms": 725.381,
-        "std_ms": 34.092,
-        "p95_ms": 794.167
+        "mean_ms": 696.957,
+        "std_ms": 65.671,
+        "p95_ms": 784.766
       },
       {
         "id": "Q6",
@@ -1620,9 +1620,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 416.886,
-        "std_ms": 29.568,
-        "p95_ms": 520.998
+        "mean_ms": 385.285,
+        "std_ms": 20.465,
+        "p95_ms": 431.829
       },
       {
         "id": "Q7",
@@ -1636,9 +1636,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 2747,
         "totalKeysExamined": 2747,
-        "mean_ms": 17.513,
-        "std_ms": 3.312,
-        "p95_ms": 27.386
+        "mean_ms": 16.036,
+        "std_ms": 2.672,
+        "p95_ms": 21.485
       },
       {
         "id": "Q8",
@@ -1652,9 +1652,9 @@
         "nReturned": 186,
         "totalDocsExamined": 186,
         "totalKeysExamined": 186,
-        "mean_ms": 1.626,
-        "std_ms": 0.406,
-        "p95_ms": 3.028
+        "mean_ms": 1.686,
+        "std_ms": 0.507,
+        "p95_ms": 3.647
       },
       {
         "id": "Q9",
@@ -1668,9 +1668,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 4235,
         "totalKeysExamined": 12487,
-        "mean_ms": 41.681,
-        "std_ms": 7.143,
-        "p95_ms": 60.053
+        "mean_ms": 37.792,
+        "std_ms": 3.381,
+        "p95_ms": 42.459
       },
       {
         "id": "Q10",
@@ -1685,9 +1685,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.601,
-        "std_ms": 0.095,
-        "p95_ms": 0.929
+        "mean_ms": 0.511,
+        "std_ms": 0.046,
+        "p95_ms": 0.665
       }
     ]
   },
@@ -1697,8 +1697,8 @@
     "config": "L1_llm",
     "index_mb": 45.16,
     "total_docs_examined": 785091,
-    "sum_mean_ms": 3434.21,
-    "sum_p95_ms": 4172.14,
+    "sum_mean_ms": 3082.4,
+    "sum_p95_ms": 3554.76,
     "integrity_ok": true,
     "queries": [
       {
@@ -1713,9 +1713,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 14598,
         "totalKeysExamined": 50178,
-        "mean_ms": 175.132,
-        "std_ms": 23.366,
-        "p95_ms": 220.201
+        "mean_ms": 154.155,
+        "std_ms": 12.76,
+        "p95_ms": 174.739
       },
       {
         "id": "Q2",
@@ -1729,9 +1729,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 50179,
         "totalKeysExamined": 50179,
-        "mean_ms": 521.499,
-        "std_ms": 45.142,
-        "p95_ms": 615.846
+        "mean_ms": 437.831,
+        "std_ms": 64.722,
+        "p95_ms": 554.448
       },
       {
         "id": "Q3",
@@ -1745,9 +1745,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 10170,
         "totalKeysExamined": 66838,
-        "mean_ms": 137.785,
-        "std_ms": 6.36,
-        "p95_ms": 149.688
+        "mean_ms": 133.626,
+        "std_ms": 10.86,
+        "p95_ms": 157.756
       },
       {
         "id": "Q4",
@@ -1761,9 +1761,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 46458,
         "totalKeysExamined": 50185,
-        "mean_ms": 483.072,
-        "std_ms": 60.933,
-        "p95_ms": 571.057
+        "mean_ms": 409.467,
+        "std_ms": 49.651,
+        "p95_ms": 488.415
       },
       {
         "id": "Q5",
@@ -1777,9 +1777,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 63490,
         "totalKeysExamined": 63490,
-        "mean_ms": 711.859,
-        "std_ms": 54.899,
-        "p95_ms": 817.247
+        "mean_ms": 656.512,
+        "std_ms": 71.862,
+        "p95_ms": 769.034
       },
       {
         "id": "Q6",
@@ -1793,9 +1793,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 266462,
-        "mean_ms": 504.359,
-        "std_ms": 47.854,
-        "p95_ms": 657.428
+        "mean_ms": 462.46,
+        "std_ms": 23.076,
+        "p95_ms": 513.533
       },
       {
         "id": "Q7",
@@ -1809,9 +1809,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 200000,
-        "mean_ms": 399.651,
-        "std_ms": 30.026,
-        "p95_ms": 498.791
+        "mean_ms": 370.076,
+        "std_ms": 12.338,
+        "p95_ms": 394.416
       },
       {
         "id": "Q8",
@@ -1825,9 +1825,9 @@
         "nReturned": 186,
         "totalDocsExamined": 186,
         "totalKeysExamined": 2632,
-        "mean_ms": 4.646,
-        "std_ms": 0.546,
-        "p95_ms": 6.174
+        "mean_ms": 4.345,
+        "std_ms": 0.553,
+        "p95_ms": 5.206
       },
       {
         "id": "Q9",
@@ -1841,9 +1841,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 266462,
-        "mean_ms": 495.72,
-        "std_ms": 44.431,
-        "p95_ms": 635.057
+        "mean_ms": 453.43,
+        "std_ms": 20.507,
+        "p95_ms": 496.528
       },
       {
         "id": "Q10",
@@ -1858,9 +1858,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 0.488,
-        "std_ms": 0.042,
-        "p95_ms": 0.65
+        "mean_ms": 0.502,
+        "std_ms": 0.102,
+        "p95_ms": 0.689
       }
     ]
   },
@@ -1870,8 +1870,8 @@
     "config": "L4_llm_validated",
     "index_mb": 45.51,
     "total_docs_examined": 587915,
-    "sum_mean_ms": 3015.26,
-    "sum_p95_ms": 3648.25,
+    "sum_mean_ms": 2946.62,
+    "sum_p95_ms": 3380.14,
     "integrity_ok": true,
     "queries": [
       {
@@ -1886,9 +1886,9 @@
         "nReturned": 14598,
         "totalDocsExamined": 14598,
         "totalKeysExamined": 50178,
-        "mean_ms": 165.181,
-        "std_ms": 18.009,
-        "p95_ms": 215.623
+        "mean_ms": 155.331,
+        "std_ms": 16.27,
+        "p95_ms": 203.864
       },
       {
         "id": "Q2",
@@ -1902,9 +1902,9 @@
         "nReturned": 50179,
         "totalDocsExamined": 50179,
         "totalKeysExamined": 50179,
-        "mean_ms": 511.815,
-        "std_ms": 46.393,
-        "p95_ms": 593.364
+        "mean_ms": 530.274,
+        "std_ms": 30.917,
+        "p95_ms": 560.74
       },
       {
         "id": "Q3",
@@ -1918,9 +1918,9 @@
         "nReturned": 10170,
         "totalDocsExamined": 10170,
         "totalKeysExamined": 10170,
-        "mean_ms": 63.726,
-        "std_ms": 6.173,
-        "p95_ms": 73.162
+        "mean_ms": 60.573,
+        "std_ms": 10.951,
+        "p95_ms": 79.826
       },
       {
         "id": "Q4",
@@ -1934,9 +1934,9 @@
         "nReturned": 46458,
         "totalDocsExamined": 46458,
         "totalKeysExamined": 50185,
-        "mean_ms": 475.717,
-        "std_ms": 43.426,
-        "p95_ms": 552.454
+        "mean_ms": 453.439,
+        "std_ms": 58.695,
+        "p95_ms": 544.172
       },
       {
         "id": "Q5",
@@ -1950,9 +1950,9 @@
         "nReturned": 63490,
         "totalDocsExamined": 63490,
         "totalKeysExamined": 63490,
-        "mean_ms": 740.728,
-        "std_ms": 52.409,
-        "p95_ms": 886.877
+        "mean_ms": 712.792,
+        "std_ms": 85.146,
+        "p95_ms": 800.53
       },
       {
         "id": "Q6",
@@ -1966,9 +1966,9 @@
         "nReturned": 5656,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 266462,
-        "mean_ms": 501.643,
-        "std_ms": 49.917,
-        "p95_ms": 611.9
+        "mean_ms": 498.752,
+        "std_ms": 36.604,
+        "p95_ms": 580.312
       },
       {
         "id": "Q7",
@@ -1982,9 +1982,9 @@
         "nReturned": 2747,
         "totalDocsExamined": 2747,
         "totalKeysExamined": 30051,
-        "mean_ms": 67.677,
-        "std_ms": 7.483,
-        "p95_ms": 88.744
+        "mean_ms": 65.054,
+        "std_ms": 5.924,
+        "p95_ms": 79.257
       },
       {
         "id": "Q8",
@@ -1998,9 +1998,9 @@
         "nReturned": 186,
         "totalDocsExamined": 186,
         "totalKeysExamined": 2632,
-        "mean_ms": 5.582,
-        "std_ms": 1.593,
-        "p95_ms": 9.378
+        "mean_ms": 5.467,
+        "std_ms": 0.919,
+        "p95_ms": 8.401
       },
       {
         "id": "Q9",
@@ -2014,9 +2014,9 @@
         "nReturned": 4235,
         "totalDocsExamined": 200000,
         "totalKeysExamined": 266462,
-        "mean_ms": 482.488,
-        "std_ms": 34.53,
-        "p95_ms": 615.814
+        "mean_ms": 464.315,
+        "std_ms": 22.405,
+        "p95_ms": 522.143
       },
       {
         "id": "Q10",
@@ -2031,9 +2031,9 @@
         "nReturned": 10,
         "totalDocsExamined": 87,
         "totalKeysExamined": 109,
-        "mean_ms": 0.705,
-        "std_ms": 0.097,
-        "p95_ms": 0.932
+        "mean_ms": 0.623,
+        "std_ms": 0.071,
+        "p95_ms": 0.891
       }
     ]
   },
@@ -2043,8 +2043,8 @@
     "config": "B0_no_index",
     "index_mb": 0.0,
     "total_docs_examined": 5000000,
-    "sum_mean_ms": 8102.86,
-    "sum_p95_ms": 9736.66,
+    "sum_mean_ms": 7916.4,
+    "sum_p95_ms": 9085.8,
     "integrity_ok": true,
     "queries": [
       {
@@ -2057,9 +2057,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 513.326,
-        "std_ms": 30.949,
-        "p95_ms": 596.942
+        "mean_ms": 487.353,
+        "std_ms": 42.018,
+        "p95_ms": 578.276
       },
       {
         "id": "Q2",
@@ -2071,9 +2071,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 1755.668,
-        "std_ms": 179.044,
-        "p95_ms": 2189.181
+        "mean_ms": 1758.506,
+        "std_ms": 98.948,
+        "p95_ms": 1930.717
       },
       {
         "id": "Q3",
@@ -2084,9 +2084,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 369.78,
-        "std_ms": 30.555,
-        "p95_ms": 455.164
+        "mean_ms": 348.217,
+        "std_ms": 17.353,
+        "p95_ms": 372.236
       },
       {
         "id": "Q4",
@@ -2098,9 +2098,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 1614.717,
-        "std_ms": 116.246,
-        "p95_ms": 1867.271
+        "mean_ms": 1705.109,
+        "std_ms": 201.414,
+        "p95_ms": 2118.544
       },
       {
         "id": "Q5",
@@ -2112,9 +2112,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 2577.883,
-        "std_ms": 162.105,
-        "p95_ms": 2901.946
+        "mean_ms": 2420.567,
+        "std_ms": 198.22,
+        "p95_ms": 2734.627
       },
       {
         "id": "Q6",
@@ -2126,9 +2126,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 301.593,
-        "std_ms": 34.343,
-        "p95_ms": 411.089
+        "mean_ms": 258.583,
+        "std_ms": 27.973,
+        "p95_ms": 286.462
       },
       {
         "id": "Q7",
@@ -2140,9 +2140,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 256.309,
-        "std_ms": 46.889,
-        "p95_ms": 399.344
+        "mean_ms": 259.252,
+        "std_ms": 26.845,
+        "p95_ms": 303.051
       },
       {
         "id": "Q8",
@@ -2153,9 +2153,9 @@
         "nReturned": 451,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 241.902,
-        "std_ms": 20.211,
-        "p95_ms": 299.584
+        "mean_ms": 223.307,
+        "std_ms": 6.636,
+        "p95_ms": 241.76
       },
       {
         "id": "Q9",
@@ -2167,9 +2167,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 267.189,
-        "std_ms": 15.168,
-        "p95_ms": 300.122
+        "mean_ms": 268.175,
+        "std_ms": 28.311,
+        "p95_ms": 319.098
       },
       {
         "id": "Q10",
@@ -2181,9 +2181,9 @@
         "nReturned": 10,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 0,
-        "mean_ms": 204.491,
-        "std_ms": 27.456,
-        "p95_ms": 316.02
+        "mean_ms": 187.329,
+        "std_ms": 7.041,
+        "p95_ms": 201.033
       }
     ]
   },
@@ -2193,8 +2193,8 @@
     "config": "B1_single_field",
     "index_mb": 33.89,
     "total_docs_examined": 3581461,
-    "sum_mean_ms": 22161.74,
-    "sum_p95_ms": 26493.24,
+    "sum_mean_ms": 13088.15,
+    "sum_p95_ms": 14549.42,
     "integrity_ok": true,
     "queries": [
       {
@@ -2209,9 +2209,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 1403.007,
-        "std_ms": 32.349,
-        "p95_ms": 1472.303
+        "mean_ms": 1286.521,
+        "std_ms": 79.095,
+        "p95_ms": 1459.122
       },
       {
         "id": "Q2",
@@ -2225,9 +2225,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 2565.161,
-        "std_ms": 72.402,
-        "p95_ms": 2659.074
+        "mean_ms": 2252.166,
+        "std_ms": 128.233,
+        "p95_ms": 2425.281
       },
       {
         "id": "Q3",
@@ -2241,9 +2241,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 75203,
         "totalKeysExamined": 75203,
-        "mean_ms": 243.748,
-        "std_ms": 28.661,
-        "p95_ms": 344.136
+        "mean_ms": 217.034,
+        "std_ms": 17.223,
+        "p95_ms": 245.936
       },
       {
         "id": "Q4",
@@ -2257,9 +2257,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 2490.172,
-        "std_ms": 128.288,
-        "p95_ms": 2941.174
+        "mean_ms": 2306.569,
+        "std_ms": 226.659,
+        "p95_ms": 2525.314
       },
       {
         "id": "Q5",
@@ -2273,9 +2273,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 6380.21,
-        "std_ms": 1794.777,
-        "p95_ms": 8080.68
+        "mean_ms": 3457.186,
+        "std_ms": 161.121,
+        "p95_ms": 3795.313
       },
       {
         "id": "Q6",
@@ -2289,9 +2289,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 3092.074,
-        "std_ms": 103.884,
-        "p95_ms": 3218.541
+        "mean_ms": 1188.464,
+        "std_ms": 60.869,
+        "p95_ms": 1304.714
       },
       {
         "id": "Q7",
@@ -2305,9 +2305,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 3062.836,
-        "std_ms": 328.718,
-        "p95_ms": 4026.007
+        "mean_ms": 1144.835,
+        "std_ms": 80.922,
+        "p95_ms": 1277.603
       },
       {
         "id": "Q8",
@@ -2321,9 +2321,9 @@
         "nReturned": 451,
         "totalDocsExamined": 6121,
         "totalKeysExamined": 6121,
-        "mean_ms": 46.419,
-        "std_ms": 5.29,
-        "p95_ms": 55.229
+        "mean_ms": 18.192,
+        "std_ms": 1.819,
+        "p95_ms": 22.583
       },
       {
         "id": "Q9",
@@ -2337,9 +2337,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 2876.0,
-        "std_ms": 882.961,
-        "p95_ms": 3693.599
+        "mean_ms": 1216.252,
+        "std_ms": 93.566,
+        "p95_ms": 1492.471
       },
       {
         "id": "Q10",
@@ -2354,9 +2354,9 @@
         "nReturned": 10,
         "totalDocsExamined": 137,
         "totalKeysExamined": 137,
-        "mean_ms": 2.108,
-        "std_ms": 0.165,
-        "p95_ms": 2.499
+        "mean_ms": 0.935,
+        "std_ms": 0.107,
+        "p95_ms": 1.088
       }
     ]
   },
@@ -2366,8 +2366,8 @@
     "config": "B2_rule_esr",
     "index_mb": 110.35,
     "total_docs_examined": 978715,
-    "sum_mean_ms": 16397.69,
-    "sum_p95_ms": 18613.0,
+    "sum_mean_ms": 8140.3,
+    "sum_p95_ms": 9231.9,
     "integrity_ok": true,
     "queries": [
       {
@@ -2382,9 +2382,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 36336,
         "totalKeysExamined": 37381,
-        "mean_ms": 743.631,
-        "std_ms": 84.681,
-        "p95_ms": 897.804
+        "mean_ms": 380.247,
+        "std_ms": 37.181,
+        "p95_ms": 445.615
       },
       {
         "id": "Q2",
@@ -2398,9 +2398,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 124975,
         "totalKeysExamined": 124975,
-        "mean_ms": 3497.181,
-        "std_ms": 310.39,
-        "p95_ms": 4265.0
+        "mean_ms": 1959.864,
+        "std_ms": 177.474,
+        "p95_ms": 2334.65
       },
       {
         "id": "Q3",
@@ -2414,9 +2414,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 25229,
         "totalKeysExamined": 25229,
-        "mean_ms": 434.008,
-        "std_ms": 46.694,
-        "p95_ms": 573.083
+        "mean_ms": 259.446,
+        "std_ms": 29.087,
+        "p95_ms": 327.36
       },
       {
         "id": "Q4",
@@ -2430,9 +2430,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 115572,
         "totalKeysExamined": 124970,
-        "mean_ms": 3289.947,
-        "std_ms": 121.588,
-        "p95_ms": 3439.312
+        "mean_ms": 1662.754,
+        "std_ms": 137.484,
+        "p95_ms": 1850.912
       },
       {
         "id": "Q5",
@@ -2446,9 +2446,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 158880,
         "totalKeysExamined": 158880,
-        "mean_ms": 4956.511,
-        "std_ms": 306.768,
-        "p95_ms": 5522.351
+        "mean_ms": 2468.266,
+        "std_ms": 162.277,
+        "p95_ms": 2722.276
       },
       {
         "id": "Q6",
@@ -2462,9 +2462,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 3098.393,
-        "std_ms": 126.06,
-        "p95_ms": 3439.243
+        "mean_ms": 1260.884,
+        "std_ms": 78.138,
+        "p95_ms": 1372.964
       },
       {
         "id": "Q7",
@@ -2478,9 +2478,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 6816,
         "totalKeysExamined": 6816,
-        "mean_ms": 104.941,
-        "std_ms": 17.018,
-        "p95_ms": 137.529
+        "mean_ms": 46.748,
+        "std_ms": 5.682,
+        "p95_ms": 54.666
       },
       {
         "id": "Q8",
@@ -2494,9 +2494,9 @@
         "nReturned": 451,
         "totalDocsExamined": 451,
         "totalKeysExamined": 451,
-        "mean_ms": 7.047,
-        "std_ms": 0.506,
-        "p95_ms": 7.76
+        "mean_ms": 3.04,
+        "std_ms": 0.382,
+        "p95_ms": 4.089
       },
       {
         "id": "Q9",
@@ -2510,9 +2510,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 10446,
         "totalKeysExamined": 30772,
-        "mean_ms": 264.537,
-        "std_ms": 24.185,
-        "p95_ms": 329.123
+        "mean_ms": 98.552,
+        "std_ms": 6.668,
+        "p95_ms": 118.81
       },
       {
         "id": "Q10",
@@ -2527,9 +2527,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 1.493,
-        "std_ms": 0.138,
-        "p95_ms": 1.794
+        "mean_ms": 0.495,
+        "std_ms": 0.034,
+        "p95_ms": 0.563
       }
     ]
   },
@@ -2539,8 +2539,8 @@
     "config": "B2_validated",
     "index_mb": 122.25,
     "total_docs_examined": 1067354,
-    "sum_mean_ms": 16821.11,
-    "sum_p95_ms": 19367.51,
+    "sum_mean_ms": 8952.01,
+    "sum_p95_ms": 10803.36,
     "integrity_ok": true,
     "queries": [
       {
@@ -2555,9 +2555,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 124975,
         "totalKeysExamined": 124975,
-        "mean_ms": 1288.89,
-        "std_ms": 51.496,
-        "p95_ms": 1378.096
+        "mean_ms": 603.208,
+        "std_ms": 56.9,
+        "p95_ms": 737.143
       },
       {
         "id": "Q2",
@@ -2571,9 +2571,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 124975,
         "totalKeysExamined": 124975,
-        "mean_ms": 3184.973,
-        "std_ms": 936.431,
-        "p95_ms": 4364.526
+        "mean_ms": 1781.955,
+        "std_ms": 120.566,
+        "p95_ms": 1987.656
       },
       {
         "id": "Q3",
@@ -2587,9 +2587,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 25229,
         "totalKeysExamined": 25229,
-        "mean_ms": 443.233,
-        "std_ms": 76.781,
-        "p95_ms": 622.696
+        "mean_ms": 227.633,
+        "std_ms": 34.343,
+        "p95_ms": 291.895
       },
       {
         "id": "Q4",
@@ -2603,9 +2603,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 115572,
         "totalKeysExamined": 124970,
-        "mean_ms": 3307.023,
-        "std_ms": 112.015,
-        "p95_ms": 3583.01
+        "mean_ms": 1742.612,
+        "std_ms": 117.268,
+        "p95_ms": 1987.272
       },
       {
         "id": "Q5",
@@ -2619,9 +2619,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 158880,
         "totalKeysExamined": 158880,
-        "mean_ms": 5116.221,
-        "std_ms": 254.234,
-        "p95_ms": 5484.873
+        "mean_ms": 2661.712,
+        "std_ms": 135.17,
+        "p95_ms": 2831.457
       },
       {
         "id": "Q6",
@@ -2635,9 +2635,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 3095.233,
-        "std_ms": 117.508,
-        "p95_ms": 3438.774
+        "mean_ms": 1721.641,
+        "std_ms": 280.572,
+        "p95_ms": 2696.91
       },
       {
         "id": "Q7",
@@ -2651,9 +2651,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 6816,
         "totalKeysExamined": 6816,
-        "mean_ms": 103.562,
-        "std_ms": 16.824,
-        "p95_ms": 146.204
+        "mean_ms": 65.974,
+        "std_ms": 19.189,
+        "p95_ms": 94.017
       },
       {
         "id": "Q8",
@@ -2667,9 +2667,9 @@
         "nReturned": 451,
         "totalDocsExamined": 451,
         "totalKeysExamined": 451,
-        "mean_ms": 7.282,
-        "std_ms": 0.36,
-        "p95_ms": 7.755
+        "mean_ms": 4.735,
+        "std_ms": 1.926,
+        "p95_ms": 8.697
       },
       {
         "id": "Q9",
@@ -2683,9 +2683,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 10446,
         "totalKeysExamined": 30772,
-        "mean_ms": 273.295,
-        "std_ms": 28.781,
-        "p95_ms": 339.704
+        "mean_ms": 141.66,
+        "std_ms": 14.569,
+        "p95_ms": 167.043
       },
       {
         "id": "Q10",
@@ -2700,9 +2700,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 1.4,
-        "std_ms": 0.255,
-        "p95_ms": 1.874
+        "mean_ms": 0.878,
+        "std_ms": 0.126,
+        "p95_ms": 1.27
       }
     ]
   },
@@ -2712,8 +2712,8 @@
     "config": "L1_llm",
     "index_mb": 113.04,
     "total_docs_examined": 1961453,
-    "sum_mean_ms": 24333.38,
-    "sum_p95_ms": 27448.32,
+    "sum_mean_ms": 11855.83,
+    "sum_p95_ms": 13850.47,
     "integrity_ok": true,
     "queries": [
       {
@@ -2728,9 +2728,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 36336,
         "totalKeysExamined": 124951,
-        "mean_ms": 1270.778,
-        "std_ms": 194.638,
-        "p95_ms": 1752.446
+        "mean_ms": 591.991,
+        "std_ms": 53.952,
+        "p95_ms": 672.26
       },
       {
         "id": "Q2",
@@ -2744,9 +2744,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 124975,
         "totalKeysExamined": 124975,
-        "mean_ms": 3459.497,
-        "std_ms": 195.964,
-        "p95_ms": 3820.958
+        "mean_ms": 1688.878,
+        "std_ms": 118.076,
+        "p95_ms": 1962.728
       },
       {
         "id": "Q3",
@@ -2760,9 +2760,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 25229,
         "totalKeysExamined": 166739,
-        "mean_ms": 984.955,
-        "std_ms": 89.596,
-        "p95_ms": 1221.715
+        "mean_ms": 459.889,
+        "std_ms": 46.449,
+        "p95_ms": 522.558
       },
       {
         "id": "Q4",
@@ -2776,9 +2776,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 115572,
         "totalKeysExamined": 124970,
-        "mean_ms": 3295.266,
-        "std_ms": 264.692,
-        "p95_ms": 3692.574
+        "mean_ms": 1739.552,
+        "std_ms": 173.778,
+        "p95_ms": 2133.351
       },
       {
         "id": "Q5",
@@ -2792,9 +2792,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 158880,
         "totalKeysExamined": 158880,
-        "mean_ms": 5179.966,
-        "std_ms": 291.63,
-        "p95_ms": 5687.791
+        "mean_ms": 3072.01,
+        "std_ms": 208.591,
+        "p95_ms": 3703.984
       },
       {
         "id": "Q6",
@@ -2808,9 +2808,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 666229,
-        "mean_ms": 3653.104,
-        "std_ms": 173.743,
-        "p95_ms": 3948.746
+        "mean_ms": 1736.111,
+        "std_ms": 115.18,
+        "p95_ms": 1955.041
       },
       {
         "id": "Q7",
@@ -2824,9 +2824,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 500000,
-        "mean_ms": 2924.504,
-        "std_ms": 182.465,
-        "p95_ms": 3515.805
+        "mean_ms": 1238.427,
+        "std_ms": 82.955,
+        "p95_ms": 1458.934
       },
       {
         "id": "Q8",
@@ -2840,9 +2840,9 @@
         "nReturned": 451,
         "totalDocsExamined": 451,
         "totalKeysExamined": 6217,
-        "mean_ms": 28.682,
-        "std_ms": 4.489,
-        "p95_ms": 42.376
+        "mean_ms": 11.664,
+        "std_ms": 1.975,
+        "p95_ms": 15.929
       },
       {
         "id": "Q9",
@@ -2856,9 +2856,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 666229,
-        "mean_ms": 3535.136,
-        "std_ms": 110.13,
-        "p95_ms": 3763.87
+        "mean_ms": 1316.648,
+        "std_ms": 54.435,
+        "p95_ms": 1424.767
       },
       {
         "id": "Q10",
@@ -2873,9 +2873,9 @@
         "nReturned": 10,
         "totalDocsExamined": 10,
         "totalKeysExamined": 10,
-        "mean_ms": 1.497,
-        "std_ms": 0.211,
-        "p95_ms": 2.038
+        "mean_ms": 0.658,
+        "std_ms": 0.142,
+        "p95_ms": 0.921
       }
     ]
   },
@@ -2885,8 +2885,8 @@
     "config": "L4_llm_validated",
     "index_mb": 114.19,
     "total_docs_examined": 1468396,
-    "sum_mean_ms": 21401.42,
-    "sum_p95_ms": 24573.45,
+    "sum_mean_ms": 9620.45,
+    "sum_p95_ms": 11415.89,
     "integrity_ok": true,
     "queries": [
       {
@@ -2901,9 +2901,9 @@
         "nReturned": 36336,
         "totalDocsExamined": 36336,
         "totalKeysExamined": 124951,
-        "mean_ms": 1172.196,
-        "std_ms": 98.524,
-        "p95_ms": 1392.05
+        "mean_ms": 482.56,
+        "std_ms": 50.147,
+        "p95_ms": 651.792
       },
       {
         "id": "Q2",
@@ -2917,9 +2917,9 @@
         "nReturned": 124975,
         "totalDocsExamined": 124975,
         "totalKeysExamined": 124975,
-        "mean_ms": 3838.331,
-        "std_ms": 171.362,
-        "p95_ms": 4035.42
+        "mean_ms": 1508.626,
+        "std_ms": 164.08,
+        "p95_ms": 1825.793
       },
       {
         "id": "Q3",
@@ -2933,9 +2933,9 @@
         "nReturned": 25229,
         "totalDocsExamined": 25229,
         "totalKeysExamined": 25229,
-        "mean_ms": 502.634,
-        "std_ms": 76.441,
-        "p95_ms": 648.997
+        "mean_ms": 196.989,
+        "std_ms": 20.971,
+        "p95_ms": 242.438
       },
       {
         "id": "Q4",
@@ -2949,9 +2949,9 @@
         "nReturned": 115572,
         "totalDocsExamined": 115572,
         "totalKeysExamined": 124970,
-        "mean_ms": 3206.815,
-        "std_ms": 200.601,
-        "p95_ms": 3539.272
+        "mean_ms": 1512.164,
+        "std_ms": 151.494,
+        "p95_ms": 1761.034
       },
       {
         "id": "Q5",
@@ -2965,9 +2965,9 @@
         "nReturned": 158880,
         "totalDocsExamined": 158880,
         "totalKeysExamined": 158880,
-        "mean_ms": 4906.549,
-        "std_ms": 287.528,
-        "p95_ms": 5597.144
+        "mean_ms": 2370.44,
+        "std_ms": 263.288,
+        "p95_ms": 2899.115
       },
       {
         "id": "Q6",
@@ -2981,9 +2981,9 @@
         "nReturned": 14067,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 666229,
-        "mean_ms": 3550.376,
-        "std_ms": 111.802,
-        "p95_ms": 3759.558
+        "mean_ms": 1640.583,
+        "std_ms": 77.576,
+        "p95_ms": 1836.889
       },
       {
         "id": "Q7",
@@ -2997,9 +2997,9 @@
         "nReturned": 6816,
         "totalDocsExamined": 6816,
         "totalKeysExamined": 75192,
-        "mean_ms": 446.852,
-        "std_ms": 44.209,
-        "p95_ms": 588.954
+        "mean_ms": 208.493,
+        "std_ms": 16.814,
+        "p95_ms": 252.988
       },
       {
         "id": "Q8",
@@ -3013,9 +3013,9 @@
         "nReturned": 451,
         "totalDocsExamined": 451,
         "totalKeysExamined": 6217,
-        "mean_ms": 28.047,
-        "std_ms": 3.089,
-        "p95_ms": 36.953
+        "mean_ms": 14.043,
+        "std_ms": 1.952,
+        "p95_ms": 19.313
       },
       {
         "id": "Q9",
@@ -3029,9 +3029,9 @@
         "nReturned": 10446,
         "totalDocsExamined": 500000,
         "totalKeysExamined": 666229,
-        "mean_ms": 3747.185,
-        "std_ms": 520.555,
-        "p95_ms": 4972.057
+        "mean_ms": 1685.47,
+        "std_ms": 101.316,
+        "p95_ms": 1924.082
       },
       {
         "id": "Q10",
@@ -3046,9 +3046,9 @@
         "nReturned": 10,
         "totalDocsExamined": 137,
         "totalKeysExamined": 178,
-        "mean_ms": 2.439,
-        "std_ms": 0.43,
-        "p95_ms": 3.043
+        "mean_ms": 1.086,
+        "std_ms": 0.33,
+        "p95_ms": 2.445
       }
     ]
   }
