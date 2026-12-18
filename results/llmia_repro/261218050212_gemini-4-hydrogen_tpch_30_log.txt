@@ -1,0 +1,107 @@
+2026-12-18 05:02:14,522 - log - WARNING - Can not find ddl for table hypopg_list_indexes
+2026-12-18 05:02:14,544 - log - WARNING - Can not find ddl for table region
+2026-12-18 05:02:14,568 - log - WARNING - Can not find ddl for table nation
+2026-12-18 05:02:14,597 - log - WARNING - Can not find ddl for table part
+2026-12-18 05:02:14,620 - log - WARNING - Can not find ddl for table supplier
+2026-12-18 05:02:14,658 - log - WARNING - Can not find ddl for table partsupp
+2026-12-18 05:02:14,685 - log - WARNING - Can not find ddl for table customer
+2026-12-18 05:02:14,759 - log - WARNING - Can not find ddl for table orders
+2026-12-18 05:02:14,902 - log - WARNING - Can not find ddl for table lineitem
+2026-12-18 05:02:14,908 - log - INFO - * Get workload
+2026-12-18 05:02:17,233 - log - INFO - * Finish workload parsing
+2026-12-18 05:02:17,233 - log - INFO - * Get workload info
+2026-12-18 05:02:17,234 - log - INFO - * Get counts info
+2026-12-18 05:02:17,236 - log - INFO - * Get NDVs
+2026-12-18 05:02:17,251 - log - INFO - Default Cost is 309840.07999999996 with 0 used indexes. [Existing Indexes Number : 0]
+2026-12-18 05:02:17,274 - log - INFO - -----------------------------------------------------------------------------
+2026-12-18 05:02:17,275 - log - INFO - [Model: gemini-4-hydrogen][Mode: index_infer] Temperature: 0.8, Samples_N: 8, Iterations: 1
+2026-12-18 05:02:17,275 - log - INFO - * Demonstration Match --> cos
+2026-12-18 05:02:17,275 - log - INFO - Demonstration Matching [4]...
+2026-12-18 05:02:17,624 - log - INFO - * demos_id --> ['demos_287', 'demos_292']
+2026-12-18 05:02:17,625 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-18 05:02:17,629 - log - INFO - * Demonstration Match Storage Constraint is 0.3
+2026-12-18 05:02:17,629 - log - INFO - ** Now is the 0th recommendation.
+2026-12-18 05:02:49,837 - log - INFO - -- Input Sequence Length is 17627 --
+2026-12-18 05:02:49,837 - log - INFO - -- Model ``GEMINI-4-HYDROGEN`` Inference [Sequence Length : 17627] ...
+2026-12-18 05:13:09,642 - log - INFO -    sample 0: LLM call failed (InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]), retrying in 60 s
+2026-12-18 05:20:35,748 - log - INFO -    sample 0: LLM call failed (InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]), retrying in 60 s
+2026-12-18 05:56:59,224 - log - INFO -    sample 2: LLM call failed (APITimeoutError: Request timed out.), retrying in 60 s
+2026-12-18 06:14:40,526 - log - INFO -    sample 3: LLM call failed (APIConnectionError: Connection error.), retrying in 60 s
+2026-12-18 06:25:42,568 - log - INFO -    sample 4: LLM call failed (InternalServerError: Error code: 503 - [{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}]), retrying in 60 s
+2026-12-18 06:30:17,715 - log - INFO -    sample 5: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:31:19,542 - log - INFO -    sample 5: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:32:21,252 - log - INFO -    sample 5: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:34:22,978 - log - INFO -    sample 6: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:35:24,759 - log - INFO -    sample 6: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:36:26,476 - log - INFO -    sample 6: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:38:28,244 - log - INFO -    sample 7: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:39:29,839 - log - INFO -    sample 7: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:40:31,503 - log - INFO -    sample 7: LLM call failed (RateLimitError: Error code: 429 - [{'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google), retrying in 60 s
+2026-12-18 06:41:31,623 - log - INFO - [CM_index_infer] Recommendations' Number is 6
+2026-12-18 06:41:31,793 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_o_orderkey_idx ON orders (o_custkey,o_orderkey) ;
+2026-12-18 06:41:31,799 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_o_orderdate_idx ON orders (o_orderkey,o_orderdate) ;
+2026-12-18 06:41:31,800 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_l_orderkey_idx ON lineitem (l_shipdate,l_orderkey) ;
+2026-12-18 06:41:31,802 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-18 06:41:31,807 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_o_orderdate_idx ON orders (o_custkey,o_orderdate) ;
+2026-12-18 06:41:31,810 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-18 06:41:31,813 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-18 06:41:31,813 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-18 06:41:31,814 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-18 06:41:31,814 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-18 06:41:31,815 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-18 06:41:31,816 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-18 06:41:31,827 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_idx ON orders (o_orderkey) ;
+2026-12-18 06:41:31,829 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX partsupp_ps_partkey_ps_suppkey_idx ON partsupp (ps_partkey,ps_suppkey) ;
+2026-12-18 06:41:31,831 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_idx ON orders (o_custkey) ;
+2026-12-18 06:41:31,856 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_orderkey_idx ON lineitem (l_orderkey) ;
+2026-12-18 06:41:31,863 - log - INFO - * the 3th estimated cost is 243617.11000000002
+2026-12-18 06:41:31,871 - log - INFO - * the 2th estimated cost is 201518.57000000004
+2026-12-18 06:41:31,872 - log - INFO - * the 0th estimated cost is 201486.57000000004
+2026-12-18 06:41:31,875 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_orderkey_l_shipdate_idx ON lineitem (l_orderkey,l_shipdate) ;
+2026-12-18 06:41:31,876 - log - INFO - * the 1th estimated cost is 201486.57000000004
+2026-12-18 06:41:31,877 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX lineitem_l_shipdate_l_orderkey_idx ON lineitem (l_shipdate,l_orderkey) ;
+2026-12-18 06:41:31,880 - log - INFO - * the 4th estimated cost is 201491.27000000002
+2026-12-18 06:41:31,881 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_o_orderkey_idx ON orders (o_custkey,o_orderkey) ;
+2026-12-18 06:41:31,884 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX part_p_brand_p_partkey_idx ON part (p_brand,p_partkey) ;
+2026-12-18 06:41:31,885 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_custkey_o_orderdate_idx ON orders (o_custkey,o_orderdate) ;
+2026-12-18 06:41:31,887 - log - INFO - [Warning] There is an index exceeding the storage constraint --> CREATE INDEX orders_o_orderkey_o_orderdate_idx ON orders (o_orderkey,o_orderdate) ;
+2026-12-18 06:41:31,939 - log - INFO - * the 5th estimated cost is 214986.27000000002
+2026-12-18 06:41:31,983 - log - INFO - [CM_index_infer] Current Best Estimated Cost is 201486.57000000004 [0]
+2026-12-18 06:41:32,012 - log - INFO - * Historical Costs Fluctuation : ['default cost', 'reduce 34.97% than default cost']
+2026-12-18 06:41:32,013 - log - INFO - * Historical Recommended Indexes Length : [0, 13]
+2026-12-18 06:41:32,013 - log - INFO - * Historical Recommended Used Indexes Length : [0, 12]
+2026-12-18 06:41:32,013 - log - INFO - -- Online Recommendation Time is 5955.796297311783.
+2026-12-18 06:41:32,013 - log - INFO - -----------------------------------------------------------------------------
+2026-12-18 06:41:32,022 - log - INFO - -- What-if Cost Evaluation --
+2026-12-18 06:41:32,052 - log - INFO - * Default Execution Time is 309840.07999999996 with Current Execution Cost 309840.07999999996.
+2026-12-18 06:41:32,052 - log - INFO - ** Updating indexes set ... 
+2026-12-18 06:41:32,052 - log - INFO - * Current Indexes Definition (25) :
+2026-12-18 06:41:32,052 - log - INFO -       CREATE INDEX supplier_s_nationkey_idx ON supplier (s_nationkey) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX partsupp_ps_supplycost_idx ON partsupp (ps_supplycost) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX customer_c_custkey_idx ON customer (c_custkey) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX customer_c_mktsegment_idx ON customer (c_mktsegment) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX nation_n_nationkey_idx ON nation (n_nationkey) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX region_r_regionkey_idx ON region (r_regionkey) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX partsupp_ps_suppkey_idx ON partsupp (ps_suppkey) ;
+2026-12-18 06:41:32,053 - log - INFO -       CREATE INDEX customer_c_nationkey_idx ON customer (c_nationkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX part_p_partkey_idx ON part (p_partkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX supplier_s_suppkey_idx ON supplier (s_suppkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX lineitem_l_orderkey_idx ON lineitem (l_orderkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX partsupp_ps_suppkey_idx ON partsupp (ps_suppkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX customer_c_mktsegment_idx ON customer (c_mktsegment) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX lineitem_l_shipdate_idx ON lineitem (l_shipdate) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX region_r_regionkey_idx ON region (r_regionkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX customer_c_custkey_idx ON customer (c_custkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX lineitem_l_orderkey_idx ON lineitem (l_orderkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX partsupp_ps_supplycost_idx ON partsupp (ps_supplycost) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX customer_c_nationkey_idx ON customer (c_nationkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX supplier_s_phone_idx ON supplier (s_phone) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX nation_n_nationkey_idx ON nation (n_nationkey) ;
+2026-12-18 06:41:32,054 - log - INFO -       CREATE INDEX supplier_s_suppkey_idx ON supplier (s_suppkey) ;
+2026-12-18 06:41:32,055 - log - INFO -       CREATE INDEX supplier_s_nationkey_idx ON supplier (s_nationkey) ;
+2026-12-18 06:41:32,055 - log - INFO -       CREATE INDEX part_p_partkey_idx ON part (p_partkey) ;
+2026-12-18 06:41:32,103 - log - INFO - **** This is the Best Estimated Result. ****
+2026-12-18 06:41:32,103 - log - INFO - * the Execution Time of the Best Recommendation Result in the 1th iteration is 201486.57000000004.
+2026-12-18 06:41:32,103 - log - INFO - * the Cost Reduction of the Best Recommendation Result in the 1th iteration is reduced by 34.97%%.
+2026-12-18 06:41:32,103 - log - INFO - ** Finished the Whole Evaluation **
