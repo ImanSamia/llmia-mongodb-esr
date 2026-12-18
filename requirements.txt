@@ -1,0 +1,9 @@
+# Python 3.11 (conda env "llmia")
+# Our MongoDB experiments + charts
+pymongo==4.20.2
+openai==1.107.2
+matplotlib==3.11.2
+duckdb==2.0.1
+
+# The LLMIA reproduction (PostgreSQL) uses the original LLMIA repo's own
+# requirements; see README section "LLMIA reproduction".
