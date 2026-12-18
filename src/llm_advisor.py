@@ -81,6 +81,11 @@ if __name__ == "__main__":
 
     hint = "--esr-hint" in sys.argv
     name = "llm_esr_hint" if hint else "llm_no_esr_hint"
+    if "--out" in sys.argv:
+        name = sys.argv[sys.argv.index("--out") + 1]
+    if os.path.exists(f"results/{name}.json") and "--overwrite" not in sys.argv:
+        print(f"results/{name}.json already exists; use --out NEW_NAME (or --overwrite).")
+        sys.exit(1)
 
     orders = MongoClient().shop.orders
     total = orders.estimated_document_count()

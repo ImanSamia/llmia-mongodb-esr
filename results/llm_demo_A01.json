@@ -1,0 +1,221 @@
+{
+  "model": "gemini-4-hydrogen",
+  "esr_hint": false,
+  "max_indexes": 6,
+  "prompt": "You are a MongoDB index advisor.\nCollection: shop.orders (50,000 documents). Fields: customer.city, customer.tier, status, payment,\nitems (array of {sku, category, qty, price}), tags (array of strings), total (number), orderDate (date).\n\nWorkload (one query per line; selectivity = fraction of documents matched by that filter condition alone):\n{\"id\": \"Q1\", \"filter\": {\"customer.city\": \"Kuala Lumpur\", \"status\": \"shipped\", \"total\": {\"$gt\": 200}}, \"sort\": {\"orderDate\": -1}, \"limit\": 0, \"selectivity\": {\"customer.city\": 0.2978, \"status\": 0.2508, \"total\": 0.9737}}\n{\"id\": \"Q2\", \"filter\": {\"status\": \"shipped\"}, \"sort\": {\"orderDate\": -1}, \"limit\": 0, \"selectivity\": {\"status\": 0.2508}}\n{\"id\": \"Q3\", \"filter\": {\"customer.tier\": \"gold\", \"orderDate\": {\"$gte\": \"2024-01-01 00:00:00\", \"$lt\": \"2025-01-01 00:00:00\"}}, \"sort\": null, \"limit\": 0, \"selectivity\": {\"customer.tier\": 0.1505, \"orderDate\": 0.3345}}\n{\"id\": \"Q4\", \"filter\": {\"payment\": \"card\", \"total\": {\"$gt\": 500}}, \"sort\": {\"orderDate\": -1}, \"limit\": 0, \"selectivity\": {\"payment\": 0.2481, \"total\": 0.9218}}\n{\"id\": \"Q5\", \"filter\": {\"items.category\": \"electronics\"}, \"sort\": {\"total\": -1}, \"limit\": 0, \"selectivity\": {\"items.category\": 0.3172}}\n{\"id\": \"Q6\", \"filter\": {\"orderDate\": {\"$gte\": \"2024-03-01 00:00:00\", \"$lt\": \"2024-04-01 00:00:00\"}}, \"sort\": {\"total\": -1}, \"limit\": 0, \"selectivity\": {\"orderDate\": 0.0278}}\n{\"id\": \"Q7\", \"filter\": {\"customer.city\": \"Penang\", \"customer.tier\": \"gold\"}, \"sort\": {\"orderDate\": -1}, \"limit\": 0, \"selectivity\": {\"customer.city\": 0.0907, \"customer.tier\": 0.1505}}\n{\"id\": \"Q8\", \"filter\": {\"tags\": \"express\", \"status\": \"delivered\", \"total\": {\"$lt\": 100}}, \"sort\": null, \"limit\": 0, \"selectivity\": {\"tags\": 0.1653, \"status\": 0.4464, \"total\": 0.0117}}\n{\"id\": \"Q9\", \"filter\": {\"status\": \"shipped\", \"payment\": \"card\", \"orderDate\": {\"$gte\": \"2024-01-01 00:00:00\", \"$lt\": \"2025-01-01 00:00:00\"}}, \"sort\": {\"total\": -1}, \"limit\": 0, \"selectivity\": {\"status\": 0.2508, \"payment\": 0.2481, \"orderDate\": 0.3345}}\n{\"id\": \"Q10\", \"filter\": {\"customer.city\": \"Penang\"}, \"sort\": {\"total\": -1}, \"limit\": 10, \"selectivity\": {\"customer.city\": 0.0907}}\n\nRecommend at most 6 indexes (compound indexes allowed) that minimise the total execution time of this workload.\nReply with JSON only, in this format:\n{\"indexes\": [{\"keys\": [[\"field\", 1 or -1], ...], \"serves\": [\"Q1\", ...], \"reason\": \"short reason\"}]}",
+  "raw_reply": "{\n  \"indexes\": [\n    {\n      \"keys\": [[\"status\", 1], [\"orderDate\", -1], [\"customer.city\", 1], [\"total\", 1]],\n      \"serves\": [\"Q1\", \"Q2\"],\n      \"reason\": \"Matches equality on status and sort on orderDate: -1 without in-memory sorting for Q1 and Q2, while filtering customer.city and total inside the index for Q1.\"\n    },\n    {\n      \"keys\": [[\"payment\", 1], [\"orderDate\", -1], [\"total\", 1], [\"status\", 1]],\n      \"serves\": [\"Q4\", \"Q9\"],\n      \"reason\": \"Avoids sorting ~11.4k docs for Q4 via (payment, orderDate: -1) with index-level total filtering, and narrows Q9 via payment and orderDate range with index-level status filtering.\"\n    },\n    {\n      \"keys\": [[\"items.category\", 1], [\"total\", -1]],\n      \"serves\": [\"Q5\"],\n      \"reason\": \"Follows ESR for Q5 by matching items.category equality and providing pre-sorted total: -1 to avoid scanning and sorting ~15.9k documents.\"\n    },\n    {\n      \"keys\": [[\"customer.city\", 1], [\"total\", -1], [\"customer.tier\", 1]],\n      \"serves\": [\"Q7\", \"Q10\"],\n      \"reason\": \"Enables a 10-document early-exit scan for Q10 via (customer.city, total: -1), and narrows Q7 to ~682 fetched docs by filtering customer.tier inside the index.\"\n    },\n    {\n      \"keys\": [[\"orderDate\", 1], [\"customer.tier\", 1]],\n      \"serves\": [\"Q3\", \"Q6\"],\n      \"reason\": \"Serves Q6's selective 2.78% orderDate range directly and lets Q3 scan the orderDate range while filtering customer.tier in the index without an extra index slot.\"\n    },\n    {\n      \"keys\": [[\"total\", 1], [\"status\", 1], [\"tags\", 1]],\n      \"serves\": [\"Q8\"],\n      \"reason\": \"Leads with the highly selective total < 100 predicate (1.17%) and filters status and tags in the index, fetching only ~43 documents.\"\n    }\n  ]\n}",
+  "llm_json": {
+    "indexes": [
+      {
+        "keys": [
+          [
+            "status",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            1
+          ]
+        ],
+        "serves": [
+          "Q1",
+          "Q2"
+        ],
+        "reason": "Matches equality on status and sort on orderDate: -1 without in-memory sorting for Q1 and Q2, while filtering customer.city and total inside the index for Q1."
+      },
+      {
+        "keys": [
+          [
+            "payment",
+            1
+          ],
+          [
+            "orderDate",
+            -1
+          ],
+          [
+            "total",
+            1
+          ],
+          [
+            "status",
+            1
+          ]
+        ],
+        "serves": [
+          "Q4",
+          "Q9"
+        ],
+        "reason": "Avoids sorting ~11.4k docs for Q4 via (payment, orderDate: -1) with index-level total filtering, and narrows Q9 via payment and orderDate range with index-level status filtering."
+      },
+      {
+        "keys": [
+          [
+            "items.category",
+            1
+          ],
+          [
+            "total",
+            -1
+          ]
+        ],
+        "serves": [
+          "Q5"
+        ],
+        "reason": "Follows ESR for Q5 by matching items.category equality and providing pre-sorted total: -1 to avoid scanning and sorting ~15.9k documents."
+      },
+      {
+        "keys": [
+          [
+            "customer.city",
+            1
+          ],
+          [
+            "total",
+            -1
+          ],
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        "serves": [
+          "Q7",
+          "Q10"
+        ],
+        "reason": "Enables a 10-document early-exit scan for Q10 via (customer.city, total: -1), and narrows Q7 to ~682 fetched docs by filtering customer.tier inside the index."
+      },
+      {
+        "keys": [
+          [
+            "orderDate",
+            1
+          ],
+          [
+            "customer.tier",
+            1
+          ]
+        ],
+        "serves": [
+          "Q3",
+          "Q6"
+        ],
+        "reason": "Serves Q6's selective 2.78% orderDate range directly and lets Q3 scan the orderDate range while filtering customer.tier in the index without an extra index slot."
+      },
+      {
+        "keys": [
+          [
+            "total",
+            1
+          ],
+          [
+            "status",
+            1
+          ],
+          [
+            "tags",
+            1
+          ]
+        ],
+        "serves": [
+          "Q8"
+        ],
+        "reason": "Leads with the highly selective total < 100 predicate (1.17%) and filters status and tags in the index, fetching only ~43 documents."
+      }
+    ]
+  },
+  "indexes": [
+    [
+      [
+        "status",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        1
+      ]
+    ],
+    [
+      [
+        "payment",
+        1
+      ],
+      [
+        "orderDate",
+        -1
+      ],
+      [
+        "total",
+        1
+      ],
+      [
+        "status",
+        1
+      ]
+    ],
+    [
+      [
+        "items.category",
+        1
+      ],
+      [
+        "total",
+        -1
+      ]
+    ],
+    [
+      [
+        "customer.city",
+        1
+      ],
+      [
+        "total",
+        -1
+      ],
+      [
+        "customer.tier",
+        1
+      ]
+    ],
+    [
+      [
+        "orderDate",
+        1
+      ],
+      [
+        "customer.tier",
+        1
+      ]
+    ],
+    [
+      [
+        "total",
+        1
+      ],
+      [
+        "status",
+        1
+      ],
+      [
+        "tags",
+        1
+      ]
+    ]
+  ]
+}
