@@ -95,8 +95,7 @@ Run from the repository root. Each script prints a table and saves a JSON file i
 
 **Order matters for the last three:** E4b reads the files written by the two time-based validator runs. If you re-run either validator, re-run E4b too.
 
-**LLM scripts (need the API key):** `src/llm_advisor.py` (`--esr-hint` for the hinted prompt) and `src/experiment_stability.py` (E2, several LLM calls). They save the LLM's answers to `results/llm_no_esr_hint.json`, `results/llm_esr_hint.json` and `results/e2_stability.json`. The experiments above read these **saved answers**, so they can be reproduced without an API key. Re-running the LLM scripts overwrites the saved answers, and LLM answers vary between calls.
-
+**LLM scripts (need the API key):** `src/llm_advisor.py` (`--esr-hint` for the hinted prompt) saves to `results/llm_no_esr_hint.json` or `results/llm_esr_hint.json`; it refuses to overwrite an existing file, so use `--out NEW_NAME` for a new run (example: `python src/llm_advisor.py --out llm_demo_A01`, screenshot A01). `src/experiment_stability.py` (E2, six LLM calls) always writes `results/e2_stability.json`, so **do not re-run it** if you want to keep our saved E2 results (shown in screenshot A02, committed on 5 Dec). The experiments read the **saved answers**, so they can be reproduced without an API key. LLM answers vary between calls.
 **What is deterministic:** documents examined, keys examined, plans and integrity checks are identical on every run. **What varies:** timings (laptop load, caching) and the gains found by the time-based validator (its search depends on noisy timings). See the report's Limitations.
 
 ---
@@ -176,6 +175,8 @@ From `results/` (charts C01–C04 in `screenshots/`):
 | 01–14 | MongoDB runs, see the table in section 4 |
 | L01, L02, L02b | LLMIA workload 0 logs (13 Dec) |
 | L03 (2 parts), L04 | LLMIA workload 1 runs (17 and 18 Dec) |
+| A01 | One live LLM advisor call (`--out llm_demo_A01`, 18 Dec) |
+| A02 | Saved E2 stability results + the commit that saved them (5 Dec) |
 | C01 | E1: documents examined and query time per index set |
 | C02 | E4b: server time at 200k/500k before and after the validator |
 | C03 | E5: write throughput |
